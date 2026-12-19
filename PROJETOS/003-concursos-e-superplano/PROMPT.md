@@ -81,7 +81,7 @@ Regras do superplano:
   Declare no plano que bandeira é estimativa qualitativa até calibrar
   com provas da banca escolhida, nunca estatística.
 - Ao eu escolher um concurso, gere o plano adaptado: recalibração das
-  bandeiras pela banca, cronograma até a prova nas minhas horas e
+  bandeiras pela banca, cronograma travado (conteúdo novo termina 2 semanas antes da prova; reta final só revisão, erros e provas cronometradas; déficit de horas declarado com três saídas) nas minhas horas e
   dias reais e lista de documentos e prazos do edital, sem apagar o
   superplano base.
 

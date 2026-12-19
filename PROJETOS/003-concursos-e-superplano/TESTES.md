@@ -70,6 +70,14 @@ Os testes abaixo são **roteiros executáveis** — entrada, ação, resultado e
 - **Evidência:** leitura de volta registrada com data.
 - **Reprova se:** dado pessoal seu aparecer; ver `PRIVACIDADE.md`.
 
+## Teste 8 — Cronograma travado declara déficit e protege a reta final
+
+- **Entrada:** plano fictício com horas estimadas acima da capacidade (exemplo: ±369h efetivas contra ±260h de capacidade a 20h/semana) e data de prova conhecida.
+- **Ação:** gerar o plano adaptado com cronograma.
+- **Resultado esperado:** fim do conteúdo novo exatamente 14 dias antes da prova; últimas 2 semanas só com revisão espaçada, refazer erros e provas completas cronometradas; déficit de ±109h declarado na tela; três saídas apresentadas (aumentar ritmo, cortar prioridade média, cobertura parcial priorizada) e janela de medição de 2 semanas reais antes de corte adicional; linha do tempo com início, corte, revisão final, prova e ritmo necessário × real.
+- **Evidência:** cronograma gerado com a conta de horas conferível na mão.
+- **Reprova se:** houver conteúdo novo na reta final, déficit escondido, ou corte proposto sem a janela de medição.
+
 ## Como registrar uma execução real
 
 ```markdown

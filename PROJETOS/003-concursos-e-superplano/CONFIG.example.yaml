@@ -60,3 +60,24 @@ horas_estudo_dia: null
 # Valores aceitos: texto com o canal que você usa. Padrão seguro: placeholder.
 # Se errar: prazo avisado em canal não lido é prazo perdido: taxa não paga, inscrição indeferida.
 canal_de_aviso: "<canal de aviso de prazos>"
+
+# [Regra do método: cronograma travado]
+# O que é / para que serve: data da prova vinda do edital oficial; dela sai o corte de conteúdo novo (prova menos 14 dias). Sem data, não há cronograma travado, há lista de desejos.
+# Valores aceitos: data AAAA-MM-DD ou placeholder. Padrão seguro: placeholder até o edital confirmar.
+# Se errar: data chutada desloca o corte e a reta final de revisão nasce no lugar errado.
+data_prova: "<AAAA-MM-DD do edital>"
+
+# O que é / para que serve: semanas finais reservadas só para revisão espaçada, refazer erros e provas completas cronometradas. Conteúdo novo não entra aqui.
+# Valores aceitos: número de semanas. Padrão do método: 2.
+# Se errar: zero semana de revisão = chegar na prova vendo matéria nova na véspera.
+semanas_revisao_final: 2
+
+# O que é / para que serve: dias de estudo por semana, para a conta de capacidade (horas/dia × dias/semana até o corte) comparada com a soma das horas estimadas dos tópicos.
+# Valores aceitos: número de 1 a 7 ou null. Padrão seguro: null = perguntar antes de montar cronograma.
+# Se errar: capacidade inflada esconde déficit de horas e o plano nasce impossível.
+dias_estudo_semana: null
+
+# O que é / para que serve: decisão do dono quando há déficit de horas, registrada e travada no plano. O agente apresenta as três saídas com números; quem escolhe é o dono.
+# Valores aceitos: aumentar_ritmo | cortar_media | cobertura_parcial | placeholder enquanto não houver déficit ou decisão.
+# Se errar: decisão não registrada vira discussão repetida a cada semana de atraso.
+decisao_deficit: "<aumentar_ritmo|cortar_media|cobertura_parcial>"

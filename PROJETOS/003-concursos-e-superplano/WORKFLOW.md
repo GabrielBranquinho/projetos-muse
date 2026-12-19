@@ -47,7 +47,7 @@ Sem restrição escrita, o ranking vira gosto do agente: concurso com lotação 
 
 ### Etapa 8 — Ao escolher um concurso, gerar o plano adaptado
 
-**Entrada:** concurso escolhido pela pessoa, com edital publicado. **Ação:** recalibrar as bandeiras pelas provas daquela banca, montar cronograma até a data da prova respeitando horas e dias reais de estudo, e listar documentos e prazos do edital. **Saída:** plano adaptado datado, derivado do superplano base sem apagar o base. **Portão:** inscrição e pagamento de taxa só com decisão expressa da pessoa, após reconfirmar prazos e requisitos no edital vigente, incluindo retificações.
+**Entrada:** concurso escolhido pela pessoa, com edital publicado. **Ação:** recalibrar as bandeiras pelas provas daquela banca, montar o cronograma travado: fim do conteúdo novo 2 semanas antes da prova, reta final só de revisão espaçada, refazer erros e provas completas cronometradas; somar as horas estimadas dos tópicos, comparar com a capacidade real (horas/dia × dias/semana até o corte) e declarar o déficit em horas se houver, apresentando as três saídas ao dono (aumentar ritmo, cortar prioridade média, cobertura parcial priorizada) com janela de medição de 2 semanas reais antes de corte adicional, e listar documentos e prazos do edital. **Saída:** plano adaptado datado, derivado do superplano base sem apagar o base. **Portão:** inscrição e pagamento de taxa só com decisão expressa da pessoa, após reconfirmar prazos e requisitos no edital vigente, incluindo retificações.
 
 ### Etapa 9 — Avisar prazos críticos com antecedência
 
@@ -92,6 +92,8 @@ Limites completos, com mitigação de cada um, em [`LIMITACOES.md`](LIMITACOES.m
 - **Afirmar requisito atendido pela descrição do agregador**, sem abrir o edital.
 - **Tratar bandeira como estatística** e abandonar subtópico verde ou azul que a banca cobra.
 - **Montar cronograma com horas que a pessoa não tem**, e o plano virar culpa em vez de roteiro.
+- **Esconder o déficit**: plano de ±369h efetivas contra ±260h de capacidade apresentado sem declarar as ±109h que faltam.
+- **Conteúdo novo na reta final**: matéria nova dentro das 2 semanas de revisão, sem decisão registrada do dono.
 - **Avisar prazo no dia do vencimento**, quando isenção e inscrição já fecharam.
 
 ## Critério de pronto e evidência

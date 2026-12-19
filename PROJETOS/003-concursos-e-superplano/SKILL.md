@@ -40,8 +40,32 @@ Registre as respostas em uma ficha de configuração e confirme com o dono antes
 5. Analise o alinhamento com o perfil: formação exigida atendida de verdade, lotação compatível, prazo viável, custo. Ranking com motivo, não só nota.
 6. Mantenha o superplano base em checklist ticável: disciplina > tópico > subtópico, cada subtópico com material completo gratuito, vídeo/playlist e exercícios gratuitos com gabarito ou resolução.
 7. Marque prioridade por recorrência em prova com bandeiras: vermelha 'quase sempre', amarela 'cai muito', verde 'só a base', azul 'raro'. Declarar que é estimativa qualitativa até calibrar com provas da banca escolhida.
-8. Ao escolher um concurso, gere o plano adaptado: recalibração das bandeiras pela banca, cronograma até a prova e lista de documentos.
+8. Ao escolher um concurso, gere o plano adaptado: recalibração das bandeiras pela banca, cronograma travado até a prova (seção seguinte) e lista de documentos.
 9. Avise prazos críticos com antecedência: fim de isenção, fim de inscrição, pagamento da taxa, local de prova.
+
+## Cronograma travado: conteúdo novo tem data de fim
+
+Em linguagem simples: plano de estudos sem data de fim do conteúdo novo empurra matéria nova até a véspera e chega na prova sem revisão. Por isso o cronograma nasce travado em cinco regras.
+
+1. **Data explícita de fim do conteúdo novo: 2 semanas antes da prova.** As últimas 2 semanas são só revisão espaçada, refazer os erros registrados e provas completas cronometradas no formato da prova (exemplo: 4 provas, com correção no dia seguinte a cada uma). Nada de conteúdo novo na reta final, nem "só mais um tópico".
+2. **Conferência obrigatória de viabilidade antes de travar.** Somar as horas estimadas de todos os tópicos e comparar com a capacidade real: horas por dia × dias por semana × semanas até a data de corte. Se a conta estourar, o déficit em horas aparece escrito na tela do plano, nunca escondido atrás de uma checklist bonita.
+3. **Priorização por bandeirinha entra na conta, não só na ordem.** Vermelho e amarelo integrais, verde só a base, azul opcional e fora da meta. É essa conta priorizada que se compara com a capacidade.
+4. **Três saídas quando há déficit, decisão do dono registrada e travada no plano:** (1) aumentar o ritmo semanal; (2) cortar mais fundo nos temas de prioridade média; (3) cobertura parcial priorizada no ritmo atual, com a reta final protegida. O agente apresenta as três com números; quem escolhe é o dono, e a escolha fica escrita no plano.
+5. **Janela de medição antes de cortar.** Antes de propor corte adicional, medir 2 semanas reais de estudo (pontos fechados, horas de fato, acerto nos exercícios) e refazer a conta com o ritmo medido, porque hora estimada por tópico pode estar inflada. Corte sem medição é chute com aparência de rigor.
+
+**Exemplo preenchido (agregados de medição real, sem dado pessoal):** plano com 78 tópicos e 412 pontos somava ±403h brutas estimadas. Priorizado por bandeirinha (vermelho/amarelo integrais, verde só base, azul fora da meta), caiu para ±369h efetivas. A capacidade real era 20h/semana até o corte, ±260h no total. Déficit declarado na tela: ±109h. As três saídas foram apresentadas com esses números e a decisão do dono ficou registrada no plano, com janela de medição de 2 semanas antes de qualquer corte adicional.
+
+**Linha do tempo visível, sempre na tela do plano:**
+
+| marco | data |
+|---|---|
+| Início do plano | `<DATA_INICIO>` |
+| Fim do conteúdo novo (corte) | `<DATA_PROVA>` − 14 dias |
+| Início da revisão final | dia seguinte ao corte |
+| Data da prova | `<DATA_PROVA>` |
+| Ritmo necessário × ritmo real | `<HORAS_NECESSARIAS_SEMANA>` × `<HORAS_REAIS_SEMANA>` |
+
+Se o ritmo real ficar abaixo do necessário por 2 semanas seguidas, a conta é refeita e as três saídas voltam à mesa. O que nunca acontece: empurrar conteúdo novo para dentro das 2 semanas finais em silêncio.
 
 ## Portões de aprovação
 - Inscrição e pagamento de taxa só com decisão expressa do candidato.
@@ -65,6 +89,10 @@ aceita_outra_cidade: false
 fontes: [agregador, edital_oficial]
 frequencia_atualizacao: "4 dias"
 horas_estudo_dia: null
+dias_estudo_semana: null
+data_prova: ""            # do edital oficial; sem ela não há corte
+semanas_revisao_final: 2  # reta final sem conteúdo novo
+decisao_deficit: ""       # aumentar_ritmo | cortar_media | cobertura_parcial
 canal_de_aviso: ""
 ```
 
@@ -79,11 +107,14 @@ canal_de_aviso: ""
 2. Simular um bloqueio (login, dado ausente ou fonte fora do ar) e confirmar que o fluxo para aquele item e reporta, sem retry em loop.
 3. Conferir que nenhum dado pessoal desnecessário foi registrado ou publicado.
 4. Repetir o ciclo e confirmar que duplicatas não entram duas vezes.
+5. Montar cronograma com horas estimadas acima da capacidade e conferir: corte 14 dias antes da prova, déficit em horas declarado na tela, três saídas apresentadas e nenhuma matéria nova na reta final.
 
 ## Erros comuns e bloqueios
 - Contar como 'aberto' concurso que ainda vai abrir: separar por situação real na data.
 - Lotação em qualquer unidade do estado conflitando com não mudar de cidade: sinalizar no ranking.
 - Bandeira de prioridade tratada como estatística: é estimativa até calibrar com a banca.
+- Cronograma sem data de corte: conteúdo novo vazando para as 2 semanas finais e prova sem revisão.
+- Déficit de horas escondido: plano maior que a capacidade real apresentado como se coubesse.
 - Login expirado, 2FA, limite de taxa ou bloqueio da fonte: parar aquele item, reportar o estado exato e seguir só o independente.
 - Fonte fora do ar ou dado contraditório: registrar a divergência com data e fonte, sem escolher o valor mais conveniente.
 

@@ -56,6 +56,14 @@ Não promete aprovação nem vaga. O projeto organiza informação e estudo: lis
 
 **Mitigação e rede de segurança:** o registro de cada concurso guarda período de inscrição, prazo de isenção, taxa, data da prova e lotação em campos separados, e os avisos tratam cada prazo como evento próprio. Orçamento para taxa e direito a isenção são perguntados na entrevista de adaptação, antes de a lista começar — não na véspera do vencimento.
 
+## Limite 7 — Cronograma que não cabe não vira cabeçalho bonito
+
+**Caso concreto (agregados de medição real):** um plano com 78 tópicos e 412 pontos somava ±403h brutas estimadas; priorizado por bandeirinha, ±369h efetivas, contra ±260h de capacidade real a 20h/semana até o corte de conteúdo novo. Déficit: ±109h. Apresentar esse plano como "cronograma até a prova" sem declarar o déficit seria mentir com checklist.
+
+**Por que acontece:** hora estimada por tópico é chute calibrado por experiência, não medição; e a vontade de cobrir tudo empurra matéria nova até a véspera, sacrificando a revisão que fixa o conteúdo.
+
+**Mitigação e rede de segurança:** conteúdo novo termina 2 semanas antes da prova e a reta final é protegida (revisão espaçada, refazer erros, provas completas cronometradas com correção no dia seguinte). A viabilidade é conferida em horas antes de travar, o déficit é declarado na tela e o dono escolhe entre aumentar o ritmo, cortar prioridade média ou cobertura parcial priorizada, com a decisão registrada no plano. Antes de corte adicional, 2 semanas de medição real refazem a conta com ritmo medido, porque a estimativa pode estar inflada.
+
 ## Como usar estes limites na prática
 
 1. **Ao ler a lista:** confira a situação de cada concurso e se o cabeçalho bate com os itens. "Aberto" sem data de fim de inscrição não é informação acionável.
