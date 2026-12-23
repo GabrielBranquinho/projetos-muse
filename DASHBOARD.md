@@ -12,9 +12,9 @@ Painel de contagens do repositório: quantos projetos existem, quantas skills ba
 - Total de projetos em `PROJETOS/`: 25 (10 migrados + 7 + 2 + 6 = 25)
 - Skills baixáveis da biblioteca 008: 17 (4 integrais + 13 pontes)
 - Entradas da [SKILL-COMPLETA](SKILL-COMPLETA/SKILL.md): 28 integrais (24 projetos ativos + 4 skills integrais da biblioteca) + apêndice das 13 pontes para a fonte única, com a relação declarada no cabeçalho do arquivo
-- Arquivos dentro das pastas de projeto: 314, incluindo 49 `SKILL.md` (24 de projeto ativo + 17 entradas da biblioteca + 8 agregadas do 017; a pasta-ponte 006 tem só README)
+- Arquivos dentro das pastas de projeto: 316, incluindo 49 `SKILL.md` (24 de projeto ativo + 17 entradas da biblioteca + 8 agregadas do 017; a pasta-ponte 006 tem só README)
 - Migração pendente: 0
-- Última atualização: 2026-12-23 (contagens conferidas na árvore do repositório nesta data; a skill completa integrada de vagas com currículo ATS entrou como arquivo extra do projeto 001, sem mudar o número de `SKILL.md` nem as 28 entradas integrais da SKILL-COMPLETA)
+- Última atualização: 2026-12-23 (contagens conferidas na árvore do repositório nesta data; a skill completa integrada de vagas com currículo ATS e o prompt pronto dela entraram como arquivos extras do projeto 001, sem mudar o número de `SKILL.md` nem as 28 entradas integrais da SKILL-COMPLETA)
 - Versão do repositório: 0.4.0 — não lançada / em desenvolvimento, sem tag nem release nesta fase
 
 Como ler: cada número acima tem denominador explícito. "28 entradas integrais" não significa 28 arquivos `SKILL.md` no repositório (são 49 sob `PROJETOS/`), e sim 28 entradas integrais do arquivo único, mais o apêndice das 13 pontes. Exemplo de leitura preenchido (fictício): uma pessoa avaliando se vale baixar tudo vê 24 projetos ativos e 28 entradas integrais, percebe que o arquivo único é grande e decide baixar só a skill do projeto que resolve o problema dela hoje, deixando a SKILL-COMPLETA como biblioteca de consulta. O painel cumpriu o papel se a decisão saiu de número contado, não de impressão de tamanho.
