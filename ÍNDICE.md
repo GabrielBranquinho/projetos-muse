@@ -24,7 +24,7 @@ Limite deste arquivo: o índice prova existência e caminho, não estado vivo. S
 - [CONTRIBUTING.md](CONTRIBUTING.md) — como contribuir.
 - [PROJETOS/README.md](PROJETOS/README.md) — os 24 projetos ativos e a pasta-ponte em tabela, estrutura de 11 arquivos por projeto e validação.
 - [LICENSE](LICENSE) — licença MIT.
-- [PROJETOS/001-triagem-de-vagas/](PROJETOS/001-triagem-de-vagas/README.md) — Triagem agêntica de vagas ([SKILL.md](PROJETOS/001-triagem-de-vagas/SKILL.md)).
+- [PROJETOS/001-triagem-de-vagas/](PROJETOS/001-triagem-de-vagas/README.md) — Triagem agêntica de vagas ([SKILL.md](PROJETOS/001-triagem-de-vagas/SKILL.md); [skill completa integrada começando pelo currículo ATS](PROJETOS/001-triagem-de-vagas/SKILL-INTEGRADA-ATS.md), documento único que junta o módulo Currículo ATS Perfeito da biblioteca 008 e esta triagem).
 - [PROJETOS/002-monitoramento-de-imoveis/](PROJETOS/002-monitoramento-de-imoveis/README.md) — Monitoramento de imóveis para alugar e comprar ([SKILL.md](PROJETOS/002-monitoramento-de-imoveis/SKILL.md)).
 - [PROJETOS/003-concursos-e-superplano/](PROJETOS/003-concursos-e-superplano/README.md) — Concursos públicos e plano de estudos para a prova ([SKILL.md](PROJETOS/003-concursos-e-superplano/SKILL.md)).
 - [PROJETOS/004-central-de-monitoramento/](PROJETOS/004-central-de-monitoramento/README.md) — Central de Monitoramento ([SKILL.md](PROJETOS/004-central-de-monitoramento/SKILL.md)).

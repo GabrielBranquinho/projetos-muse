@@ -6,7 +6,7 @@ Este projeto é uma **biblioteca de skills próprias publicadas como arquivos Ma
 
 - Categoria: biblioteca
 - Dificuldade: média
-- Estado: 4 skills integrais e 13 pontes de referência para a fonte única como arquivos individuais baixáveis em [`SKILLS/`](SKILLS/), com catálogo em [`CATALOGO.md`](CATALOGO.md)
+- Estado: 4 skills integrais e 13 pontes de referência para a fonte única como arquivos individuais baixáveis em [`SKILLS/`](SKILLS/), com catálogo em [`CATALOGO.md`](CATALOGO.md). A skill integral de currículo ATS e a ponte de triagem de vagas também existem juntas, num documento único começando pelo currículo, na [skill completa integrada](../001-triagem-de-vagas/SKILL-INTEGRADA-ATS.md) do projeto 001.
 
 ## Como usar
 

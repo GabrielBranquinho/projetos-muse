@@ -10,11 +10,11 @@ Painel de contagens do repositório: quantos projetos existem, quantas skills ba
 - Projetos publicados em 2026-12-17 (018–019): 2
 - Projetos publicados em 2026-12-18 (020–025): 6
 - Total de projetos em `PROJETOS/`: 25 (10 migrados + 7 + 2 + 6 = 25)
-- Skills baixáveis da biblioteca 008: 16
+- Skills baixáveis da biblioteca 008: 17 (4 integrais + 13 pontes)
 - Entradas da [SKILL-COMPLETA](SKILL-COMPLETA/SKILL.md): 28 integrais (24 projetos ativos + 4 skills integrais da biblioteca) + apêndice das 13 pontes para a fonte única, com a relação declarada no cabeçalho do arquivo
-- Arquivos dentro das pastas de projeto: 311, incluindo 49 `SKILL.md` (24 de projeto ativo + 17 entradas da biblioteca + 8 agregadas do 017; a pasta-ponte 006 tem só README)
+- Arquivos dentro das pastas de projeto: 314, incluindo 49 `SKILL.md` (24 de projeto ativo + 17 entradas da biblioteca + 8 agregadas do 017; a pasta-ponte 006 tem só README)
 - Migração pendente: 0
-- Última atualização: 2026-12-18 (contagens conferidas na árvore do repositório nesta data)
+- Última atualização: 2026-12-23 (contagens conferidas na árvore do repositório nesta data; a skill completa integrada de vagas com currículo ATS entrou como arquivo extra do projeto 001, sem mudar o número de `SKILL.md` nem as 28 entradas integrais da SKILL-COMPLETA)
 - Versão do repositório: 0.4.0 — não lançada / em desenvolvimento, sem tag nem release nesta fase
 
 Como ler: cada número acima tem denominador explícito. "28 entradas integrais" não significa 28 arquivos `SKILL.md` no repositório (são 49 sob `PROJETOS/`), e sim 28 entradas integrais do arquivo único, mais o apêndice das 13 pontes. Exemplo de leitura preenchido (fictício): uma pessoa avaliando se vale baixar tudo vê 24 projetos ativos e 28 entradas integrais, percebe que o arquivo único é grande e decide baixar só a skill do projeto que resolve o problema dela hoje, deixando a SKILL-COMPLETA como biblioteca de consulta. O painel cumpriu o papel se a decisão saiu de número contado, não de impressão de tamanho.
@@ -48,7 +48,7 @@ Limite do painel: ele conta estrutura publicada, não operação. Quantas vagas 
 | 024 | [Auditoria de qualidade de repositório por lotes — padrão perfeito](PROJETOS/024-auditoria-padrao-perfeito/README.md) | Governança / método | Publicado em 18/12/2026 | [SKILL.md](PROJETOS/024-auditoria-padrao-perfeito/SKILL.md) |
 | 025 | [Estilo do dono: skill genérica sanitizada](PROJETOS/025-estilo-do-dono/README.md) | Conteúdo / método | Publicado em 18/12/2026 | [SKILL.md](PROJETOS/025-estilo-do-dono/SKILL.md) |
 
-## Skills baixáveis publicadas (16)
+## Skills baixáveis publicadas (17)
 [Agente de código OpenCode](PROJETOS/008-biblioteca-de-skills/SKILLS/agente_codigo_opencode/SKILL.md) · [Agente de Especificação](PROJETOS/008-biblioteca-de-skills/SKILLS/agente_especificacao/SKILL.md) · [Automação com n8n](PROJETOS/008-biblioteca-de-skills/SKILLS/automacao_n8n/SKILL.md) · [Conto Narrado](PROJETOS/008-biblioteca-de-skills/SKILLS/conto_narrado/SKILL.md) · [Currículo ATS Perfeito](PROJETOS/008-biblioteca-de-skills/SKILLS/curriculo_ats_perfeito/SKILL.md) · [Design Visual](PROJETOS/008-biblioteca-de-skills/SKILLS/design_visual/SKILL.md) · [Engenharia Reversa de Vídeo](PROJETOS/008-biblioteca-de-skills/SKILLS/engenharia_reversa_video/SKILL.md) · [Motion com GSAP](PROJETOS/008-biblioteca-de-skills/SKILLS/gsap_motion/SKILL.md) · [Infográfico Animado](PROJETOS/008-biblioteca-de-skills/SKILLS/infografico_animado/SKILL.md) · [Triagem de vagas](PROJETOS/008-biblioteca-de-skills/SKILLS/job_vacancy_triage/SKILL.md) · [Marketing de Conteúdo](PROJETOS/008-biblioteca-de-skills/SKILLS/marketing_conteudo/SKILL.md) · [Monitoramento de imóveis para alugar e comprar](PROJETOS/008-biblioteca-de-skills/SKILLS/monitoramento-imoveis/SKILL.md) · [Motion Design](PROJETOS/008-biblioteca-de-skills/SKILLS/motion_design/SKILL.md) · [Produzir Vídeo Dinâmico](PROJETOS/008-biblioteca-de-skills/SKILLS/produzir_video_dinamico/SKILL.md) · [Vídeo com Remotion](PROJETOS/008-biblioteca-de-skills/SKILLS/remotion_video/SKILL.md) · [Testar Página no Chrome](PROJETOS/008-biblioteca-de-skills/SKILLS/testar_pagina_chrome/SKILL.md) · [Video QA Gate](PROJETOS/008-biblioteca-de-skills/SKILLS/video_qa_gate/SKILL.md)
 
 ## Pendentes

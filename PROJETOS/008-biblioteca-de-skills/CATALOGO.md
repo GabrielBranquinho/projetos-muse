@@ -12,7 +12,7 @@ O inventário lista o que está disponível ao agente — skills próprias, skil
 
 - **Quer controlar como o agente trabalha** (especificação, triagem, monitoramento, QA): Agente de Especificação (ponte para o 012), Triagem de vagas (ponte para o 001), Monitoramento de imóveis (ponte para o 002) ou Video QA Gate (ponte para o 014).
 - **Quer produzir conteúdo** (vídeo, conto, design, marketing): Marketing de Conteúdo e Produzir Vídeo Dinâmico são integrais aqui; Engenharia Reversa de Vídeo e Video QA Gate apontam para o 014; Conto Narrado, Design Visual, Motion Design, Motion com GSAP, Infográfico Animado e Vídeo com Remotion apontam para o agregador 017.
-- **Quer currículo que a triagem automática consiga ler** (versões por função, palavra-chave só com atividade real, lacunas declaradas): Currículo ATS Perfeito é integral aqui e alimenta a Triagem de vagas (projeto 001) no onboarding.
+- **Quer currículo que a triagem automática consiga ler** (versões por função, palavra-chave só com atividade real, lacunas declaradas): Currículo ATS Perfeito é integral aqui e alimenta a Triagem de vagas (projeto 001) no onboarding; os dois módulos juntos, num documento único começando pelo currículo, estão na [skill completa integrada](../001-triagem-de-vagas/SKILL-INTEGRADA-ATS.md) do projeto 001.
 - **Quer automatizar ou testar**: Agente de código OpenCode é integral aqui; Automação com n8n e Testar Página no Chrome apontam para o 017.
 
 Se duas entradas parecem servir, leia o "quando usar / quando não usar" da fonte única: a fronteira está escrita no método, não neste índice.

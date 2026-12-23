@@ -10,7 +10,7 @@ Você não precisa saber de cabeça onde procurar: a skill **indica as plataform
 
 ## Como usar
 
-1. Baixe [`SKILL.md`](SKILL.md) e coloque na sua IA. Ela é autossuficiente: contém entrevista de adaptação, passo a passo, portões e modelo de registro.
+1. Baixe [`SKILL.md`](SKILL.md) e coloque na sua IA. Ela é autossuficiente: contém entrevista de adaptação, passo a passo, portões e modelo de registro. Quem quer o sistema inteiro num documento só, começando pelo currículo ATS aprovado antes da primeira candidatura, baixa a [skill completa integrada](SKILL-INTEGRADA-ATS.md) desta pasta, que junta o módulo de currículo da biblioteca 008 e esta triagem na ordem certa.
 2. Responda à entrevista de adaptação: funções que aceita e recusa, formação e credenciais reais, cidade e deslocamento aceitável, piso salarial, desqualificadores absolutos, plataformas marcadas da lista indicada que a própria skill apresenta (Brasil e fora do Brasil, com o que cada uma é e para quem serve — você só escolhe, não precisa saber os nomes de cabeça) e a ordem delas, empresa/comunidade de talentos onde você é cadastrado e recebe alertas (com site externo de carreiras e domínio oficial dos alertas), frequência de checagem, versões de currículo — no onboarding, o currículo base passa pela skill [Currículo ATS Perfeito](../008-biblioteca-de-skills/SKILLS/curriculo_ats_perfeito/SKILL.md) da biblioteca 008, que gera as versões por função legíveis por ATS, e a triagem candidata usando esse currículo. Campo sem resposta fica vazio e vira pergunta quando necessário — nunca é completado com o valor plausível.
 3. Ajuste [`CONFIG.example.yaml`](CONFIG.example.yaml) com os seus valores, trocando cada `<...>`; os comentários de cada chave dizem o que ela recebe e o que acontece se errar.
 4. Use [`PROMPT.md`](PROMPT.md) como pedido inicial e [`WORKFLOW.md`](WORKFLOW.md) para ver o fluxo completo antes da primeira rodada.
@@ -39,6 +39,7 @@ Todos os nomes, empresas e valores abaixo são inventados para mostrar o método
 ## O que tem dentro desta pasta
 
 - [`SKILL.md`](SKILL.md) — a regra completa e autossuficiente: entrevista, portões binários, dedup, fonte empresa/comunidade de talentos com alertas, formulário só com dado factual e a extensão de e-mail de recrutadores.
+- [`SKILL-INTEGRADA-ATS.md`](SKILL-INTEGRADA-ATS.md) — a skill completa integrada num documento único, começando pelo currículo: Parte I, currículo ATS perfeito (módulo integral da biblioteca 008); Parte II, vagas automáticas (esta triagem); Parte III, o contrato entre os módulos, onboarding com aprovação da pessoa e manutenção. É o arquivo para baixar quando a pessoa quer currículo e candidatura automática juntos, sem montar a integração na mão.
 - [`WORKFLOW.md`](WORKFLOW.md) — o fluxo da checagem do início ao aviso, na ordem em que acontece.
 - [`PROMPT.md`](PROMPT.md) — pedido inicial reproduzível para colar na sua IA.
 - [`CONFIG.example.yaml`](CONFIG.example.yaml) — variáveis comentadas (portais, piso, frequência, currículos) com placeholders.

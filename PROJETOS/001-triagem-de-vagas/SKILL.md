@@ -5,7 +5,7 @@ description: Monitora fontes de vagas em sequência — portais e, quando houver
 
 # Triagem agêntica de vagas — SKILL
 
-Arquivo autossuficiente: baixe este `.md`, coloque na sua IA (Muse, Claude Code ou outra) e peça para executar. A IA deve fazer a entrevista de adaptação antes de começar e nunca presumir os dados do autor original.
+Arquivo autossuficiente: baixe este `.md`, coloque na sua IA (Muse, Claude Code ou outra) e peça para executar. A IA deve fazer a entrevista de adaptação antes de começar e nunca presumir os dados do autor original. A versão completa integrada desta triagem com o currículo ATS, num documento único começando pelo currículo da pessoa, é a [`SKILL-INTEGRADA-ATS.md`](SKILL-INTEGRADA-ATS.md) desta pasta.
 
 ## Quando usar
 Monitora fontes de vagas em sequência — portais de vagas e, quando houver, empresa ou comunidade de talentos onde a pessoa já é cadastrada, com alertas por e-mail e site externo de carreiras —, lê cada anúncio por completo, aplica portões binários de elegibilidade, registra tudo em um ledger deduplicado e só se candidata quando todos os portões passam.
