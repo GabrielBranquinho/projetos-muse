@@ -26,7 +26,7 @@ Em linguagem simples: além dos portais onde qualquer pessoa procura vaga, muita
 6. Plataformas: a IA apresenta a lista indicada da seção "Plataformas indicadas" (Brasil primeiro se você busca no Brasil; internacional primeiro se busca fora ou remoto para fora) e você só marca quais usar — pode acrescentar fonte própria e reordenar a ordem sugerida. Quais perfis cadastrados a IA pode alterar e quais nunca?
 7. Há empresa ou comunidade de talentos onde você já é cadastrado e recebe alertas de vagas por e-mail? Qual é o site externo de carreiras dela e o domínio oficial dos alertas? Em que posição da ordem essa fonte entra? O perfil de candidato externo pode ser alterado ou é intocável?
 8. Frequência das checagens e canal de aviso? O que merece aviso imediato e o que é só resumo?
-9. Quais versões de currículo existem e para que tipo de vaga cada uma serve?
+9. Quais versões de currículo existem e para que tipo de vaga cada uma serve? No onboarding, peça o currículo base e as qualificações da pessoa e rode a skill [Currículo ATS Perfeito](../008-biblioteca-de-skills/SKILLS/curriculo_ats_perfeito/SKILL.md) da biblioteca 008: ela audita o arquivo, monta a matriz competência × evidência × versão e gera as versões por função legíveis por sistema de triagem automática (ATS), sem inventar fato. A triagem começa só depois disso e candidata usando esse currículo ATS, na versão da função de cada vaga; fato novo declarado em formulário volta primeiro para a matriz e as versões se regeneram antes da próxima candidatura.
 
 Registre as respostas em uma ficha de configuração e confirme com o dono antes da primeira execução. Campo sem resposta fica vazio e vira pergunta quando necessário.
 

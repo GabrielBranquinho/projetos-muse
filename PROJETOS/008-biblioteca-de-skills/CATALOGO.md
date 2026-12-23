@@ -2,7 +2,7 @@
 
 ## Para que serve, em linguagem simples
 
-Este é o **índice único da biblioteca e do inventário**: as 16 entradas em [`SKILLS/`](SKILLS/) — **3 skills integrais** publicadas aqui como arquivos autossuficientes baixáveis e **13 pontes curtas** que apontam para a fonte única de cada método — e o método de inventário de skills, ferramentas e plugins absorvido do antigo projeto 006 em 18/12/2026. Skill integral: baixe o `SKILL.md`, coloque na sua IA e ela fará as perguntas de adaptação antes de executar, com entrevista, configuração por placeholders, passo a passo, portões de aprovação, exemplo preenchido fictício, limites e privacidade. Ponte: o arquivo só redireciona, porque o método mora num projeto próprio ou no agregador 017 e duas cópias integrais divergiriam com o tempo. Nenhum arquivo contém dado pessoal, caminho local ou credencial do autor; "genérico" aqui significa adaptável para qualquer pessoa, nunca raso. Baixar a skill não instala conector nem concede permissão no seu ambiente.
+Este é o **índice único da biblioteca e do inventário**: as 17 entradas em [`SKILLS/`](SKILLS/) — **4 skills integrais** publicadas aqui como arquivos autossuficientes baixáveis e **13 pontes curtas** que apontam para a fonte única de cada método — e o método de inventário de skills, ferramentas e plugins absorvido do antigo projeto 006 em 18/12/2026. Skill integral: baixe o `SKILL.md`, coloque na sua IA e ela fará as perguntas de adaptação antes de executar, com entrevista, configuração por placeholders, passo a passo, portões de aprovação, exemplo preenchido fictício, limites e privacidade. Ponte: o arquivo só redireciona, porque o método mora num projeto próprio ou no agregador 017 e duas cópias integrais divergiriam com o tempo. Nenhum arquivo contém dado pessoal, caminho local ou credencial do autor; "genérico" aqui significa adaptável para qualquer pessoa, nunca raso. Baixar a skill não instala conector nem concede permissão no seu ambiente.
 
 ## Inventário (absorvido do antigo projeto 006 em 18/12/2026)
 
@@ -12,15 +12,17 @@ O inventário lista o que está disponível ao agente — skills próprias, skil
 
 - **Quer controlar como o agente trabalha** (especificação, triagem, monitoramento, QA): Agente de Especificação (ponte para o 012), Triagem de vagas (ponte para o 001), Monitoramento de imóveis (ponte para o 002) ou Video QA Gate (ponte para o 014).
 - **Quer produzir conteúdo** (vídeo, conto, design, marketing): Marketing de Conteúdo e Produzir Vídeo Dinâmico são integrais aqui; Engenharia Reversa de Vídeo e Video QA Gate apontam para o 014; Conto Narrado, Design Visual, Motion Design, Motion com GSAP, Infográfico Animado e Vídeo com Remotion apontam para o agregador 017.
+- **Quer currículo que a triagem automática consiga ler** (versões por função, palavra-chave só com atividade real, lacunas declaradas): Currículo ATS Perfeito é integral aqui e alimenta a Triagem de vagas (projeto 001) no onboarding.
 - **Quer automatizar ou testar**: Agente de código OpenCode é integral aqui; Automação com n8n e Testar Página no Chrome apontam para o 017.
 
 Se duas entradas parecem servir, leia o "quando usar / quando não usar" da fonte única: a fronteira está escrita no método, não neste índice.
 
-## Skills integrais nesta biblioteca (3)
+## Skills integrais nesta biblioteca (4)
 
 | Skill | Finalidade | Arquivo |
 |---|---|---|
 | Agente de código OpenCode | Usar o OpenCode como agente de código alternativo isolado, sob orquestração. | [SKILLS/agente_codigo_opencode/SKILL.md](SKILLS/agente_codigo_opencode/SKILL.md) |
+| Currículo ATS Perfeito | Currículo legível por sistema de triagem automática (ATS) e por recrutador, sem inventar fato; no onboarding da candidatura automática, gera as versões por função que a triagem de vagas usa. | [SKILLS/curriculo_ats_perfeito/SKILL.md](SKILLS/curriculo_ats_perfeito/SKILL.md) |
 | Marketing de Conteúdo | Roteiros e ganchos com promessa cumprida e CTA único. | [SKILLS/marketing_conteudo/SKILL.md](SKILLS/marketing_conteudo/SKILL.md) |
 | Produzir Vídeo Dinâmico | Vídeo curto sem aparecer na câmera, cortes e legendas curtas. | [SKILLS/produzir_video_dinamico/SKILL.md](SKILLS/produzir_video_dinamico/SKILL.md) |
 

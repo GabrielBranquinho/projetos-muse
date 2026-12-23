@@ -9,4 +9,6 @@ Este arquivo é uma **ponte curta**, não a skill. Desde **18/12/2026**, o méto
 
 **Motivo da ponte:** o método é o projeto 001 (também publicado como produto auto-apply-jobs-agent); a cópia aqui duplicava a fonte e podia divergir dela. Antes, a biblioteca guardava uma cópia integral ao lado da fonte, e duas cópias do mesmo método divergem com o tempo — quem baixava a cópia velha executava regra vencida sem saber. A ponte mantém o caminho antigo resolvendo e o catálogo completo, sem duplicar o texto. O `PROMPT.md` que acompanhava a cópia foi removido na mesma data pelo mesmo motivo; o prompt vigente mora ao lado da fonte única.
 
+**Currículo no onboarding:** antes da primeira triagem, a candidatura automática pede o currículo base da pessoa e roda a skill integral [Currículo ATS Perfeito](../curriculo_ats_perfeito/SKILL.md) desta biblioteca, que gera as versões por função legíveis por sistema de triagem automática (ATS) sem inventar fato; a triagem candidata usando esse currículo ATS, na versão da função da vaga. Currículo velho ou ilegível para a máquina não entra em candidatura automática sem passar por lá.
+
 Se você chegou aqui por um link antigo, nada se perdeu: o método completo, com regras exclusivas que só existiam nesta cópia incorporadas ao destino na fusão, está no arquivo apontado acima.

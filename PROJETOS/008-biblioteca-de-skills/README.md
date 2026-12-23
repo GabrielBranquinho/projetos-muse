@@ -6,7 +6,7 @@ Este projeto é uma **biblioteca de skills próprias publicadas como arquivos Ma
 
 - Categoria: biblioteca
 - Dificuldade: média
-- Estado: 3 skills integrais e 13 pontes de referência para a fonte única como arquivos individuais baixáveis em [`SKILLS/`](SKILLS/), com catálogo em [`CATALOGO.md`](CATALOGO.md)
+- Estado: 4 skills integrais e 13 pontes de referência para a fonte única como arquivos individuais baixáveis em [`SKILLS/`](SKILLS/), com catálogo em [`CATALOGO.md`](CATALOGO.md)
 
 ## Como usar
 
@@ -39,8 +39,8 @@ Do outro lado, o exemplo de publicação: ao preparar uma skill própria para a 
 ## O que tem dentro desta pasta
 
 - [`SKILL.md`](SKILL.md) — a regra da biblioteca: padrão autossuficiente, sanitização, catálogo e segurança com skills de terceiros.
-- [`CATALOGO.md`](CATALOGO.md) — catálogo completo das 16 entradas (3 integrais + 13 pontes), com a finalidade de cada uma.
-- [`SKILLS/`](SKILLS/) — as 16 entradas (3 integrais + 13 pontes) individuais baixáveis, cada uma em sua pasta: agente de código alternativo, agente de especificação, automação com n8n, conto narrado, design visual, engenharia reversa de vídeo, motion com GSAP, infográfico animado, triagem de vagas, marketing de conteúdo, monitoramento de imóveis, motion design, produzir vídeo dinâmico, vídeo com Remotion, testar página no Chrome e QA de vídeo.
+- [`CATALOGO.md`](CATALOGO.md) — catálogo completo das 17 entradas (4 integrais + 13 pontes), com a finalidade de cada uma.
+- [`SKILLS/`](SKILLS/) — as 17 entradas (4 integrais + 13 pontes) individuais baixáveis, cada uma em sua pasta: agente de código alternativo, agente de especificação, automação com n8n, conto narrado, currículo ATS perfeito, design visual, engenharia reversa de vídeo, motion com GSAP, infográfico animado, triagem de vagas, marketing de conteúdo, monitoramento de imóveis, motion design, produzir vídeo dinâmico, vídeo com Remotion, testar página no Chrome e QA de vídeo.
 - [`WORKFLOW.md`](WORKFLOW.md) — o fluxo de publicar e manter uma skill na biblioteca.
 - [`PROMPT.md`](PROMPT.md) — pedido inicial reproduzível para a sua IA.
 - [`CONFIG.example.yaml`](CONFIG.example.yaml) — licença, padrão de escrita e versionamento comentados, com placeholders.

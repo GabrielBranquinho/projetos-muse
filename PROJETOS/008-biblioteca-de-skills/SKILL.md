@@ -1,6 +1,6 @@
 ---
 name: biblioteca-de-skills
-description: Biblioteca de skills próprias publicadas como arquivos autossuficientes (3 integrais e 13 pontes para a fonte única) e inventário pesquisável de skills, ferramentas e plugins com origem, permissão de edição e refresh com diferença; listar não autoriza instalar.
+description: Biblioteca de skills próprias publicadas como arquivos autossuficientes (4 integrais e 13 pontes para a fonte única) e inventário pesquisável de skills, ferramentas e plugins com origem, permissão de edição e refresh com diferença; listar não autoriza instalar.
 ---
 
 # Biblioteca e inventário de skills, ferramentas e plugins — SKILL

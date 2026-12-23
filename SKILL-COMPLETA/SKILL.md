@@ -1,11 +1,11 @@
 ---
 name: skill-completa
-description: Arquivo único com as 27 entradas integrais deste repositório (24 projetos ativos e 3 skills integrais da biblioteca 008) e apêndice das 13 pontes para a fonte única, para instalar tudo de uma vez e executar um projeto por vez seguindo a seção correspondente, com entrevista de adaptação, portões de aprovação e limites de cada skill.
+description: Arquivo único com as 28 entradas integrais deste repositório (24 projetos ativos e 4 skills integrais da biblioteca 008) e apêndice das 13 pontes para a fonte única, para instalar tudo de uma vez e executar um projeto por vez seguindo a seção correspondente, com entrevista de adaptação, portões de aprovação e limites de cada skill.
 ---
 
 # Skill completa — Todas as automações e projetos
 
-Um único arquivo com as **27 entradas integrais** deste repositório, para quem quer instalar tudo de uma vez no seu agente de IA: as skills dos 24 projetos ativos (001–025, com o 006 como pasta-ponte para o 008 desde a fusão de 18/12/2026) e as 3 skills integrais da biblioteca do projeto 008 (`agente-codigo-opencode`, `marketing-conteudo` e `produzir-video-dinamico`). Cada entrada abaixo é o texto vigente da skill na pasta de origem, com o caminho declarado, para o arquivo único não virar uma cópia velha disfarçada de completa. Ao final, o **apêndice das 13 pontes** aponta cada skill que virou referência para a fonte única dela, sem duplicar o método.
+Um único arquivo com as **28 entradas integrais** deste repositório, para quem quer instalar tudo de uma vez no seu agente de IA: as skills dos 24 projetos ativos (001–025, com o 006 como pasta-ponte para o 008 desde a fusão de 18/12/2026) e as 4 skills integrais da biblioteca do projeto 008 (`agente-codigo-opencode`, `marketing-conteudo`, `produzir-video-dinamico` e `curriculo-ats-perfeito`). Cada entrada abaixo é o texto vigente da skill na pasta de origem, com o caminho declarado, para o arquivo único não virar uma cópia velha disfarçada de completa. Ao final, o **apêndice das 13 pontes** aponta cada skill que virou referência para a fonte única dela, sem duplicar o método.
 
 ## Como usar
 
@@ -18,7 +18,7 @@ Um único arquivo com as **27 entradas integrais** deste repositório, para quem
 
 Uma pessoa fictícia dona de uma loja de cerâmica baixa este arquivo e cola o prompt pedindo o projeto 013 (Retenção de conhecimento), com o objetivo "transformar os vídeos de técnica que salvo em cartões de revisão", contexto "loja de cerâmica, estudo 3 vezes por semana" e critério de pronto "primeiros 5 cartões criados, cada um com ideia central, pergunta de recuperação e fonte". O agente lê só a seção do projeto 013, faz a entrevista daquela skill, registra as respostas na configuração dela e cria os cartões. As outras 26 entradas integrais não são executadas nem resumidas: ficam disponíveis para quando ela pedir outro projeto, um por vez.
 
-## Índice das 27 entradas integrais
+## Índice das 28 entradas integrais
 
 | # | Nome da skill | Origem | Arquivo fonte |
 |---|---|---|---|
@@ -32,31 +32,32 @@ Uma pessoa fictícia dona de uma loja de cerâmica baixa este arquivo e cola o p
 | 8 | `agente-codigo-opencode` | Biblioteca 008 (integral) | [PROJETOS/008-biblioteca-de-skills/SKILLS/agente_codigo_opencode/SKILL.md](../PROJETOS/008-biblioteca-de-skills/SKILLS/agente_codigo_opencode/SKILL.md) |
 | 9 | `marketing-conteudo` | Biblioteca 008 (integral) | [PROJETOS/008-biblioteca-de-skills/SKILLS/marketing_conteudo/SKILL.md](../PROJETOS/008-biblioteca-de-skills/SKILLS/marketing_conteudo/SKILL.md) |
 | 10 | `produzir-video-dinamico` | Biblioteca 008 (integral) | [PROJETOS/008-biblioteca-de-skills/SKILLS/produzir_video_dinamico/SKILL.md](../PROJETOS/008-biblioteca-de-skills/SKILLS/produzir_video_dinamico/SKILL.md) |
-| 11 | `salvos-do-instagram` | Projeto 009 | [PROJETOS/009-salvos-do-instagram/SKILL.md](../PROJETOS/009-salvos-do-instagram/SKILL.md) |
-| 12 | `curriculos-e-perfis` | Projeto 010 | [PROJETOS/010-curriculos-e-perfis/SKILL.md](../PROJETOS/010-curriculos-e-perfis/SKILL.md) |
-| 13 | `eficiencia_token` | Projeto 011 | [PROJETOS/011-eficiencia-de-token/SKILL.md](../PROJETOS/011-eficiencia-de-token/SKILL.md) |
-| 14 | `agente-especificacao` | Projeto 012 | [PROJETOS/012-agente-de-especificacao/SKILL.md](../PROJETOS/012-agente-de-especificacao/SKILL.md) |
-| 15 | `retencao-de-conhecimento` | Projeto 013 | [PROJETOS/013-retencao-de-conhecimento/SKILL.md](../PROJETOS/013-retencao-de-conhecimento/SKILL.md) |
-| 16 | `engenharia-reversa-de-video` | Projeto 014 | [PROJETOS/014-engenharia-reversa-de-video-e-qa/SKILL.md](../PROJETOS/014-engenharia-reversa-de-video-e-qa/SKILL.md) |
-| 17 | `organizacao-de-conversas` | Projeto 015 | [PROJETOS/015-organizacao-de-conversas/SKILL.md](../PROJETOS/015-organizacao-de-conversas/SKILL.md) |
-| 18 | `academia-de-desenvolvimento` | Projeto 016 | [PROJETOS/016-academia-de-desenvolvimento/SKILL.md](../PROJETOS/016-academia-de-desenvolvimento/SKILL.md) |
-| 19 | `ferramentas-complementares` | Projeto 017 | [PROJETOS/017-ferramentas-complementares/SKILL.md](../PROJETOS/017-ferramentas-complementares/SKILL.md) |
-| 20 | `checklist-por-projeto` | Projeto 018 | [PROJETOS/018-checklist-por-projeto/SKILL.md](../PROJETOS/018-checklist-por-projeto/SKILL.md) |
-| 21 | `vigia-de-estado` | Projeto 019 | [PROJETOS/019-vigia-de-estado/SKILL.md](../PROJETOS/019-vigia-de-estado/SKILL.md) |
-| 22 | `script-na-frente-agente-supervisiona` | Projeto 020 | [PROJETOS/020-script-na-frente-agente-supervisiona/SKILL.md](../PROJETOS/020-script-na-frente-agente-supervisiona/SKILL.md) |
-| 23 | `sobrecarga-de-coordenacao` | Projeto 021 | [PROJETOS/021-sobrecarga-de-coordenacao/SKILL.md](../PROJETOS/021-sobrecarga-de-coordenacao/SKILL.md) |
-| 24 | `protocolo-de-verificacao` | Projeto 022 | [PROJETOS/022-protocolo-de-verificacao/SKILL.md](../PROJETOS/022-protocolo-de-verificacao/SKILL.md) |
-| 25 | `superficie-nova-e-auditoria` | Projeto 023 | [PROJETOS/023-superficie-nova-e-auditoria/SKILL.md](../PROJETOS/023-superficie-nova-e-auditoria/SKILL.md) |
-| 26 | `auditoria-padrao-perfeito` | Projeto 024 | [PROJETOS/024-auditoria-padrao-perfeito/SKILL.md](../PROJETOS/024-auditoria-padrao-perfeito/SKILL.md) |
-| 27 | `estilo-do-dono` | Projeto 025 | [PROJETOS/025-estilo-do-dono/SKILL.md](../PROJETOS/025-estilo-do-dono/SKILL.md) |
+| 11 | `curriculo-ats-perfeito` | Biblioteca 008 (integral) | [PROJETOS/008-biblioteca-de-skills/SKILLS/curriculo_ats_perfeito/SKILL.md](../PROJETOS/008-biblioteca-de-skills/SKILLS/curriculo_ats_perfeito/SKILL.md) |
+| 12 | `salvos-do-instagram` | Projeto 009 | [PROJETOS/009-salvos-do-instagram/SKILL.md](../PROJETOS/009-salvos-do-instagram/SKILL.md) |
+| 13 | `curriculos-e-perfis` | Projeto 010 | [PROJETOS/010-curriculos-e-perfis/SKILL.md](../PROJETOS/010-curriculos-e-perfis/SKILL.md) |
+| 14 | `eficiencia_token` | Projeto 011 | [PROJETOS/011-eficiencia-de-token/SKILL.md](../PROJETOS/011-eficiencia-de-token/SKILL.md) |
+| 15 | `agente-especificacao` | Projeto 012 | [PROJETOS/012-agente-de-especificacao/SKILL.md](../PROJETOS/012-agente-de-especificacao/SKILL.md) |
+| 16 | `retencao-de-conhecimento` | Projeto 013 | [PROJETOS/013-retencao-de-conhecimento/SKILL.md](../PROJETOS/013-retencao-de-conhecimento/SKILL.md) |
+| 17 | `engenharia-reversa-de-video` | Projeto 014 | [PROJETOS/014-engenharia-reversa-de-video-e-qa/SKILL.md](../PROJETOS/014-engenharia-reversa-de-video-e-qa/SKILL.md) |
+| 18 | `organizacao-de-conversas` | Projeto 015 | [PROJETOS/015-organizacao-de-conversas/SKILL.md](../PROJETOS/015-organizacao-de-conversas/SKILL.md) |
+| 19 | `academia-de-desenvolvimento` | Projeto 016 | [PROJETOS/016-academia-de-desenvolvimento/SKILL.md](../PROJETOS/016-academia-de-desenvolvimento/SKILL.md) |
+| 20 | `ferramentas-complementares` | Projeto 017 | [PROJETOS/017-ferramentas-complementares/SKILL.md](../PROJETOS/017-ferramentas-complementares/SKILL.md) |
+| 21 | `checklist-por-projeto` | Projeto 018 | [PROJETOS/018-checklist-por-projeto/SKILL.md](../PROJETOS/018-checklist-por-projeto/SKILL.md) |
+| 22 | `vigia-de-estado` | Projeto 019 | [PROJETOS/019-vigia-de-estado/SKILL.md](../PROJETOS/019-vigia-de-estado/SKILL.md) |
+| 23 | `script-na-frente-agente-supervisiona` | Projeto 020 | [PROJETOS/020-script-na-frente-agente-supervisiona/SKILL.md](../PROJETOS/020-script-na-frente-agente-supervisiona/SKILL.md) |
+| 24 | `sobrecarga-de-coordenacao` | Projeto 021 | [PROJETOS/021-sobrecarga-de-coordenacao/SKILL.md](../PROJETOS/021-sobrecarga-de-coordenacao/SKILL.md) |
+| 25 | `protocolo-de-verificacao` | Projeto 022 | [PROJETOS/022-protocolo-de-verificacao/SKILL.md](../PROJETOS/022-protocolo-de-verificacao/SKILL.md) |
+| 26 | `superficie-nova-e-auditoria` | Projeto 023 | [PROJETOS/023-superficie-nova-e-auditoria/SKILL.md](../PROJETOS/023-superficie-nova-e-auditoria/SKILL.md) |
+| 27 | `auditoria-padrao-perfeito` | Projeto 024 | [PROJETOS/024-auditoria-padrao-perfeito/SKILL.md](../PROJETOS/024-auditoria-padrao-perfeito/SKILL.md) |
+| 28 | `estilo-do-dono` | Projeto 025 | [PROJETOS/025-estilo-do-dono/SKILL.md](../PROJETOS/025-estilo-do-dono/SKILL.md) |
 
 ## Pontes e duplicidade resolvida (reorganização de 18/12/2026)
 
-Até 18/12/2026, este arquivo tinha 41 entradas porque a biblioteca 008 guardava cópias integrais de métodos que já tinham fonte única em projeto próprio ou no agregador 017, e o inventário era um projeto separado (006). Na reorganização: o 006 foi fundido ao 008 e virou pasta-ponte; 13 cópias da biblioteca viraram pontes curtas para a fonte única, com regras exclusivas incorporadas ao destino antes de pontear; e restaram 3 skills integrais na biblioteca. Por isso são 27 entradas integrais + apêndice de 13 pontes. Nome repetido entre entrada integral e ponte (ex.: `agente-especificacao` no projeto 012 e na ponte da biblioteca) não é duplicidade de método: a ponte só aponta para a entrada integral. As 8 skills agregadas do projeto 017 são a fonte única das suas pontes e não entram como entradas separadas aqui, porque a skill roteadora do 017 (entrada integral) é quem as carrega.
+Até 18/12/2026, este arquivo tinha 41 entradas porque a biblioteca 008 guardava cópias integrais de métodos que já tinham fonte única em projeto próprio ou no agregador 017, e o inventário era um projeto separado (006). Na reorganização: o 006 foi fundido ao 008 e virou pasta-ponte; 13 cópias da biblioteca viraram pontes curtas para a fonte única, com regras exclusivas incorporadas ao destino antes de pontear; e restaram 3 skills integrais na biblioteca, às quais se somou a de currículo ATS em 23/12/2026. Por isso são 28 entradas integrais + apêndice de 13 pontes. Nome repetido entre entrada integral e ponte (ex.: `agente-especificacao` no projeto 012 e na ponte da biblioteca) não é duplicidade de método: a ponte só aponta para a entrada integral. As 8 skills agregadas do projeto 017 são a fonte única das suas pontes e não entram como entradas separadas aqui, porque a skill roteadora do 017 (entrada integral) é quem as carrega.
 
 ## Como este arquivo é montado (técnico)
 
-Cada entrada é concatenada a partir do `SKILL.md` vigente na pasta de origem, na ordem do índice acima, precedida de um comentário com o caminho de origem. O frontmatter `name`/`description` de cada skill é mantido dentro da entrada, como registro do identificador original; o frontmatter que vale para este arquivo único é o do topo. Links internos relativos de uma entrada são reescritos para continuarem válidos a partir desta pasta, apontando para o arquivo real na pasta do projeto. Quando uma skill muda na origem, este arquivo precisa ser regenerado no mesmo ciclo e a contagem conferida de novo: 24 projetos ativos + 3 skills integrais = 27 entradas, mais o apêndice das 13 pontes. Entrada cuja origem não existe mais, ou skill nova fora do índice, é defeito de regeneração.
+Cada entrada é concatenada a partir do `SKILL.md` vigente na pasta de origem, na ordem do índice acima, precedida de um comentário com o caminho de origem. O frontmatter `name`/`description` de cada skill é mantido dentro da entrada, como registro do identificador original; o frontmatter que vale para este arquivo único é o do topo. Links internos relativos de uma entrada são reescritos para continuarem válidos a partir desta pasta, apontando para o arquivo real na pasta do projeto. Quando uma skill muda na origem, este arquivo precisa ser regenerado no mesmo ciclo e a contagem conferida de novo: 24 projetos ativos + 4 skills integrais = 28 entradas, mais o apêndice das 13 pontes. Entrada cuja origem não existe mais, ou skill nova fora do índice, é defeito de regeneração.
 
 ## Regras gerais que valem para todas
 
@@ -75,7 +76,7 @@ Cada entrada é concatenada a partir do `SKILL.md` vigente na pasta de origem, n
 
 ---
 
-<!-- Entrada 1 de 27 · Origem: PROJETOS/001-triagem-de-vagas/SKILL.md -->
+<!-- Entrada 1 de 28 · Origem: PROJETOS/001-triagem-de-vagas/SKILL.md -->
 
 ---
 name: triagem-de-vagas
@@ -105,7 +106,7 @@ Em linguagem simples: além dos portais onde qualquer pessoa procura vaga, muita
 6. Plataformas: a IA apresenta a lista indicada da seção "Plataformas indicadas" (Brasil primeiro se você busca no Brasil; internacional primeiro se busca fora ou remoto para fora) e você só marca quais usar — pode acrescentar fonte própria e reordenar a ordem sugerida. Quais perfis cadastrados a IA pode alterar e quais nunca?
 7. Há empresa ou comunidade de talentos onde você já é cadastrado e recebe alertas de vagas por e-mail? Qual é o site externo de carreiras dela e o domínio oficial dos alertas? Em que posição da ordem essa fonte entra? O perfil de candidato externo pode ser alterado ou é intocável?
 8. Frequência das checagens e canal de aviso? O que merece aviso imediato e o que é só resumo?
-9. Quais versões de currículo existem e para que tipo de vaga cada uma serve?
+9. Quais versões de currículo existem e para que tipo de vaga cada uma serve? No onboarding, peça o currículo base e as qualificações da pessoa e rode a skill [Currículo ATS Perfeito](../PROJETOS/008-biblioteca-de-skills/SKILLS/curriculo_ats_perfeito/SKILL.md) da biblioteca 008: ela audita o arquivo, monta a matriz competência × evidência × versão e gera as versões por função legíveis por sistema de triagem automática (ATS), sem inventar fato. A triagem começa só depois disso e candidata usando esse currículo ATS, na versão da função de cada vaga; fato novo declarado em formulário volta primeiro para a matriz e as versões se regeneram antes da próxima candidatura.
 
 Registre as respostas em uma ficha de configuração e confirme com o dono antes da primeira execução. Campo sem resposta fica vazio e vira pergunta quando necessário.
 
@@ -263,7 +264,7 @@ Antes de reportar, reconcilie os registros: compare ledger, acompanhamento e not
 
 ---
 
-<!-- Entrada 2 de 27 · Origem: PROJETOS/002-monitoramento-de-imoveis/SKILL.md -->
+<!-- Entrada 2 de 28 · Origem: PROJETOS/002-monitoramento-de-imoveis/SKILL.md -->
 
 ---
 name: monitoramento-de-imoveis
@@ -367,7 +368,7 @@ Na compra, reporte só números vigentes verificados em fonte oficial na data da
 
 ---
 
-<!-- Entrada 3 de 27 · Origem: PROJETOS/003-concursos-e-superplano/SKILL.md -->
+<!-- Entrada 3 de 28 · Origem: PROJETOS/003-concursos-e-superplano/SKILL.md -->
 
 ---
 name: concursos-e-superplano
@@ -500,7 +501,7 @@ Não promete aprovação nem vaga. Edital pode ser retificado; a fonte oficial m
 
 ---
 
-<!-- Entrada 4 de 27 · Origem: PROJETOS/004-central-de-monitoramento/SKILL.md -->
+<!-- Entrada 4 de 28 · Origem: PROJETOS/004-central-de-monitoramento/SKILL.md -->
 
 ---
 name: central-de-monitoramento
@@ -592,7 +593,7 @@ O painel mostra o estado registrado nas fontes; não prova que uma automação e
 
 ---
 
-<!-- Entrada 5 de 27 · Origem: PROJETOS/005-industria-automatica/SKILL.md -->
+<!-- Entrada 5 de 28 · Origem: PROJETOS/005-industria-automatica/SKILL.md -->
 
 ---
 name: industria-automatica
@@ -805,7 +806,7 @@ Não promete seguidores, alcance nem receita em nenhuma das três plataformas. C
 
 ---
 
-<!-- Entrada 6 de 27 · Origem: PROJETOS/007-sistema-operacional-do-agente/SKILL.md -->
+<!-- Entrada 6 de 28 · Origem: PROJETOS/007-sistema-operacional-do-agente/SKILL.md -->
 
 ---
 name: sistema-operacional-do-agente
@@ -908,7 +909,7 @@ Método reduz retrabalho de coordenação; não garante resultado externo nem su
 
 ---
 
-<!-- Entrada 7 de 27 · Origem: PROJETOS/008-biblioteca-de-skills/SKILL.md -->
+<!-- Entrada 7 de 28 · Origem: PROJETOS/008-biblioteca-de-skills/SKILL.md -->
 
 ---
 name: biblioteca-de-skills
@@ -1011,7 +1012,7 @@ Baixar a skill não instala conector nem concede permissão; cada ambiente adapt
 
 ---
 
-<!-- Entrada 8 de 27 · Origem: PROJETOS/008-biblioteca-de-skills/SKILLS/agente_codigo_opencode/SKILL.md -->
+<!-- Entrada 8 de 28 · Origem: PROJETOS/008-biblioteca-de-skills/SKILLS/agente_codigo_opencode/SKILL.md -->
 
 ---
 name: agente-codigo-opencode
@@ -1120,7 +1121,7 @@ O que nunca entra em registro, arquivo ou conversa: valor de credencial, token, 
 
 ---
 
-<!-- Entrada 9 de 27 · Origem: PROJETOS/008-biblioteca-de-skills/SKILLS/marketing_conteudo/SKILL.md -->
+<!-- Entrada 9 de 28 · Origem: PROJETOS/008-biblioteca-de-skills/SKILLS/marketing_conteudo/SKILL.md -->
 
 ---
 name: marketing-conteudo
@@ -1226,7 +1227,7 @@ Conteúdo público não carrega dado pessoal: nada de endereço, telefone, docum
 
 ---
 
-<!-- Entrada 10 de 27 · Origem: PROJETOS/008-biblioteca-de-skills/SKILLS/produzir_video_dinamico/SKILL.md -->
+<!-- Entrada 10 de 28 · Origem: PROJETOS/008-biblioteca-de-skills/SKILLS/produzir_video_dinamico/SKILL.md -->
 
 ---
 name: produzir-video-dinamico
@@ -1334,7 +1335,184 @@ Sem pessoa na câmera, o risco muda de lugar: foto de ambiente real pode mostrar
 
 ---
 
-<!-- Entrada 11 de 27 · Origem: PROJETOS/009-salvos-do-instagram/SKILL.md -->
+<!-- Entrada 11 de 28 · Origem: PROJETOS/008-biblioteca-de-skills/SKILLS/curriculo_ats_perfeito/SKILL.md -->
+
+---
+name: curriculo-ats-perfeito
+description: Constrói, audita e direciona currículos que sistemas de triagem automática (ATS) e recrutadores leem sem erro, a partir de um currículo base e de uma função desejada, com anúncio de vaga opcional. Auditoria técnica do PDF original, diagnóstico de conteúdo, coluna única sem tabelas nem imagens, competências com qualificadores honestos, matriz competência × evidência × versão, palavras-chave só quando correspondem a atividade real documentada, análise de lacunas com perguntas exatas e auditoria independente de fidelidade frase a frase. Nunca inventa processo, posição, norma, registro, habilitação ou resultado. Integra com a skill de candidatura automática de vagas. Use quando a pessoa pedir currículo ATS, currículo para uma vaga, revisão de currículo, versões por função ou currículo para alimentar triagem automática.
+---
+
+# Skill completa — Currículo ATS perfeito: legível pela máquina, verdadeiro para o recrutador
+
+**Versão de 23 de dezembro de 2026.** Documento em português brasileiro, em linguagem fácil e em linguagem técnica, para quem nunca ouviu falar de ATS entender o que esta skill faz e para quem for operar não ter buraco onde inventar. Os dados de Gabriel aparecem só onde são necessários como **exemplo preenchido, marcado como exemplo**. Nenhuma senha, CPF, telefone, CEP, endereço completo ou nome completo consta deste documento, e nenhum deve ser acrescentado a ele. Currículo de verdade leva contato; esta skill, que é genérica e adaptável por placeholders, não leva.
+
+## 1. O que é isto, em linguagem simples
+
+Imagine que, antes de um recrutador ler o seu currículo, um robô lê primeiro. Esse robô é o ATS, sigla de *Applicant Tracking System*, o sistema que as empresas usam para receber candidaturas, guardar currículos num banco e buscar candidatos por palavra-chave: o recrutador digita "soldagem com eletrodo revestido E7018" e o sistema mostra quem tem essas palavras no currículo. O problema é que esse robô lê mal. Se o currículo tem duas colunas, ele mistura as colunas e lê uma frase colada na outra. Se a experiência está dentro de uma tabela bonita, ele pode pular a tabela inteira. Se o texto é uma imagem, como foto ou PDF escaneado, ele não lê nada. Se o cargo está escrito só num ícone ou numa caixa colorida, para ele esse cargo não existe. Currículo lindo para o olho humano pode ser invisível para a máquina que decide quem aparece na busca.
+
+Esta skill resolve os dois lados ao mesmo tempo. Do lado da máquina, ela monta um currículo em coluna única, texto de verdade, seções com nomes padrão que qualquer sistema reconhece, datas num formato só e palavras-chave escritas do jeito que o anúncio da vaga escreve. Do lado da verdade, ela só escreve o que a pessoa realmente fez, com o verbo certo: quem observou uma atividade não vira quem executou; quem fez um curso não vira quem tem anos de prática; quem não tem um certificado não ganha esse certificado porque o anúncio pede. O resultado não é um currículo enfeitado para enganar robô. É o mesmo currículo verdadeiro, organizado para ser lido sem erro pela máquina e conferido sem tropeço pelo recrutador que vem depois dela.
+
+E ela não entrega só o currículo. Junto vão o diagnóstico do que estava errado no original, uma tabela que liga cada competência à prova dela, a lista do que falta para a vaga desejada e as perguntas exatas do que só a pessoa pode responder. Lacuna não se preenche com chute: lacuna se declara, se pergunta e, enquanto não houver resposta, fica de fora do currículo.
+
+## 2. Para quem serve, o que ela não faz e o limite honesto do ATS
+
+Serve para quem tem um currículo base, uma função desejada e quer uma versão que passe pela triagem automática sem mentir: quem está começando e tem mais curso e vivência do que experiência formal, quem tem várias frentes e precisa de uma versão por função, e quem vai se candidatar a uma vaga concreta e quer o currículo direcionado a ela. No exemplo preenchido deste documento, as funções são técnico em química, mecânico de manutenção, soldador e caldeireiro, com um currículo completo só para vaga ampla ou portal que aceita arquivo único. Outra pessoa troca essa lista pelas funções dela nos placeholders da seção 18, sem mudar o método.
+
+Ela não garante entrevista, não garante aprovação em ATS nenhum e não promete nota nem probabilidade de chamada. Isso precisa ficar dito sem rodeio: não existe um ATS único. Cada empresa usa um sistema, cada sistema extrai texto do seu jeito, e boa parte da triagem continua sendo humana ou por pergunta de formulário, não por palavra-chave. Quem vende "currículo que passa em 100% dos ATS" está vendendo certeza que não tem. O que esta skill garante é o que está sob controle de quem escreve: texto extraível na ordem certa, seções reconhecíveis, datas consistentes, palavra-chave presente quando a atividade é real e nenhuma afirmação sem evidência. Isso elimina a eliminação boba, a de quem era qualificado e sumiu da busca porque o robô não conseguiu ler. O resto, ser chamado, depende da vaga, da concorrência e do recrutador, e nenhuma formatação controla isso.
+
+Ela também não inventa experiência, não cria certificado, não sobe nível de idioma, não transforma curso em diploma, não escreve carta de apresentação disfarçada de currículo e não enche o texto de palavra-chave repetida para tentar enganar busca. Palavra-chave repetida sem atividade por trás, além de desonesta, é detectável: o recrutador lê o currículo que o robô aprovou, e o que não se sustenta na leitura humana cai na entrevista ou na conferência de documentos.
+
+## 3. Entrada e saída: o contrato da skill
+
+A entrada mínima são duas coisas: o currículo base da pessoa, em qualquer formato legível (PDF, DOCX ou texto), e a função desejada, dita em uma frase, por exemplo "soldador" ou "técnico de laboratório". O anúncio de uma vaga real é opcional e muda o trabalho: sem anúncio, entrega-se a versão ATS daquela função, pronta para banco de talentos e candidatura geral; com anúncio, entrega-se a versão direcionada àquela vaga, com a comparação requisito a requisito da seção 11. Declarações da própria pessoa, dadas na conversa, entram como fonte com o mesmo peso do currículo base, e divergência entre declaração e documento se declara, nunca se resolve em silêncio escolhendo a versão mais bonita.
+
+A saída é um pacote de cinco peças, sempre juntas. Primeira, o currículo ATS perfeito, em PDF de texto selecionável, pronto para enviar. Segunda, o diagnóstico: o que o original tinha de problema técnico e de conteúdo, e o que foi corrigido. Terceira, a matriz competência × evidência × versão, que mostra de onde saiu cada competência afirmada e em quais versões ela entra. Quarta, a análise de lacunas: o que a função ou o anúncio pede e a pessoa não comprova, classificado sem maquiagem. Quinta, as perguntas exatas do que falta: cada pergunta nomeia o fato que falta e por que ele importa, para a pessoa responder em uma frase e a lacuna fechar ou virar decisão consciente de deixar fora. Entregar só o currículo bonito, sem diagnóstico, matriz e lacunas, é entregar metade da skill: a pessoa recebe um arquivo e não sabe o que ele afirma, o que ele omite nem o que ainda falta.
+
+Quando faltar dado essencial para não escrever falso, como data de uma experiência ou nível real de idioma, não se trava a entrega inteira nem se inventa o dado. Entrega-se o pacote com o ponto marcado na análise de lacunas e a pergunta exata, e o currículo sai sem aquela afirmação ou com a forma mais conservadora que a evidência sustenta. Marcador entre colchetes, como `[MÊS DE INÍCIO]`, só entra em rascunho interno, nunca no PDF que vai para a empresa.
+
+## 4. Princípios inegociáveis: fidelidade antes de palavra-chave
+
+O primeiro princípio é que currículo é documento de fato, não texto de propaganda. Experiência, competência, resultado, número, data, certificado, registro profissional e nível de autonomia só entram se vierem do currículo base, de declaração da pessoa ou de documento dela. Faltou a fonte, a afirmação não entra, por mais que o anúncio peça exatamente aquilo. Esse princípio vale também para o que parece detalhe: processo de soldagem que a pessoa não praticou, posição de soldagem que não executou, norma regulamentadora que não cursou, registro em conselho que não tem, carteira de motorista que não possui e resultado numérico que ninguém mediu são os exemplos clássicos de invenção que esta skill proíbe nomeadamente, porque são os que o recrutador confere primeiro.
+
+O segundo princípio é o verbo conservador. "Acompanhei" não vira "executei", "auxiliei" não vira "realizei sozinho", "observei" não vira "operei", "participei" não vira "liderei". Observação é vivência e se escreve como vivência, com o qualificador junto, conforme a seção 8. Isso não enfraquece o currículo de quem está começando; pelo contrário, é o que permite afirmar muita coisa verdadeira sem medo da pergunta seguinte. Quem escreve "acompanhamento, por observação, de montagem e soldagem de estruturas industriais" pode responder qualquer pergunta sobre isso com a verdade. Quem escreve "montagem e soldagem de estruturas industriais" sem ter executado vai cair na primeira pergunta técnica.
+
+O terceiro princípio é que palavra-chave segue a atividade, nunca o contrário. A palavra do anúncio entra no currículo quando, e somente quando, corresponde a uma atividade real documentada, escrita na terminologia do anúncio e de forma natural na frase, como detalha a seção 10. Requisito do anúncio sem atividade correspondente é lacuna, e lacuna se reporta, não se disfarça com sinônimo esperto.
+
+O quarto princípio é omitir o que não ajuda e expõe. Carga horária de curso não entra no currículo, porque não prova competência e convida comparação desfavorável; entra nome do curso, instituição e ano de conclusão. Dado pessoal desnecessário também não entra: nada de CPF, número de documento, endereço completo, data de nascimento, estado civil ou foto. Currículo leva nome, cidade e estado, telefone, e-mail e, quando houver, link de perfil profissional. O resto é dado que a empresa pede depois, no formulário dela, se precisar.
+
+O quinto princípio é que "qualificado" e "habilitado" são palavras com dono. Só se escreve "qualificado" para uma função, ou "habilitado" para uma atividade regulada, quando há comprovação formal disso: diploma, certificado, registro ou habilitação correspondente. Curso concluído se escreve como curso concluído, com o conteúdo praticado. Vivência se escreve como vivência. A palavra forte sem papel por trás é exatamente o tipo de afirmação que elimina na conferência de documentos, depois de a pessoa já ter passado na entrevista.
+
+## 5. Auditoria técnica do PDF original: ler como a máquina lê
+
+Antes de reescrever qualquer linha, audita-se o arquivo que a pessoa já tem, porque metade dos problemas de currículo não está no texto, está no arquivo. A auditoria técnica responde a uma pergunta: se um ATS extrair o texto deste PDF do jeito mais simples possível, o que ele vai enxergar? Para responder, extrai-se o texto em mais de um modo e compara-se o resultado. Extração simples, que segue a ordem interna do arquivo, mostra a ordem de leitura que um sistema apressado recebe. Extração com layout, que tenta preservar colunas e posições, mostra como o documento parece para o olho. Quando os dois modos divergem muito, quando frase de uma coluna cola na frase da outra ou quando seção inteira some num dos modos, o arquivo tem problema estrutural, mesmo que na tela esteja perfeito.
+
+Na mesma passada conferem-se quatro coisas. Fontes: se estão incorporadas ao arquivo, porque fonte não incorporada pode ser substituída na abertura e quebrar acento e espaçamento, e se são fontes comuns, porque fonte exótica é risco sem benefício. Imagens: se há imagem no arquivo e, havendo, se algum texto importante mora dentro dela, porque texto em imagem é texto que a máquina não lê; foto, logotipo e ícone decorativo são peso e risco sem função em currículo ATS. Metadados: título, autor e demais campos do arquivo, porque metadado herdado de modelo alheio, com nome de outra pessoa ou de programa, é descuido visível e às vezes carrega dado que não devia viajar. Ordem de leitura e estrutura: se o PDF é etiquetado, isto é, se carrega a estrutura lógica de títulos e parágrafos que ajuda sistemas e leitores de tela, e se a sequência extraída respeita a sequência visual, nome primeiro, contato depois, seções na ordem.
+
+O resultado da auditoria técnica entra no diagnóstico com fato e consequência, não com adjetivo. Não se escreve "PDF mal formatado"; escreve-se, por exemplo, "extração simples mistura a coluna de competências com a de experiência; um ATS pode registrar competência trocada ou perder a seção". Exemplo preenchido, a partir dos cinco currículos de Gabriel conferidos em 23/12/2026: os cinco PDFs são de coluna única, texto selecionável e etiquetados, gerados em LibreOffice, com duas páginas A4 cada, ou seja, a base técnica já estava boa; os problemas encontrados foram de conteúdo e consistência, detalhados na seção 6, não de estrutura de arquivo. Registrar também o que está certo faz parte do diagnóstico, porque impede a pessoa de trocar o que funciona achando que está consertando.
+
+Ferramenta de auditoria é qualquer extrator de texto de PDF e qualquer inspetor de fontes, imagens e metadados; o método não depende de programa específico. O que não se faz é declarar o arquivo bom só porque abriu bonito na tela. Tela é leitura humana. Auditoria técnica é leitura de máquina, e é ela que decide se o currículo existe para o sistema de triagem.
+
+## 6. Diagnóstico de conteúdo: o que o texto afirma, omite e contradiz
+
+Com o arquivo auditado, lê-se o conteúdo letra por letra procurando cinco tipos de problema. Contradição interna: a mesma informação dita de dois jeitos, como nível de idioma num lugar e outro nível noutro, ou data de experiência diferente entre versões. Afirmação sem evidência: competência listada que nenhuma experiência, curso ou projeto sustenta. Evidência sem afirmação: atividade real que está no currículo base ou foi declarada e não aparece como competência, perdendo palavra-chave legítima. Excesso que dilui: objetivo com várias funções ao mesmo tempo, lista comportamental genérica igual à de todo mundo, projeto antigo sem relação com a função ocupando o espaço do que importa. E erro técnico de termo: nome de processo, eletrodo, ferramenta ou norma escrito errado, que além de não casar com a busca do recrutador sinaliza desconhecimento justamente no ponto forte.
+
+Exemplo preenchido, dos mesmos cinco currículos de Gabriel, para mostrar o diagnóstico funcionando sobre material real. Primeiro, os cinco arquivos dizem inglês avançado com certificado de curso de idiomas, mas o nível real declarado e vigente é intermediário, com boa leitura técnica; a correção é baixar para intermediário em todas as versões, porque nível de idioma inflado é descoberto na primeira conversa e contamina o resto do currículo. Segundo, duas versões escrevem o eletrodo como "ER 6013", e o correto é E6013: o prefixo ER designa eletrodo ou vareta nus de outro processo, e quem recruta soldador percebe o erro na hora, além de a busca por E6013 não encontrar o arquivo. Terceiro, a versão completa traz objetivo com quatro funções ao mesmo tempo, o que serve para banco de talentos geral, mas dilui qualquer candidatura específica; versão direcionada tem um objetivo só, conforme a seção 7. Quarto, as formações trazem só o ano, sem mês, enquanto as experiências trazem mês e ano; a padronização da seção 7 resolve. Quinto, há divergência conhecida de mês de início da experiência mais recente entre currículo e carteira, e a decisão registrada da pessoa é manter o mês que está nos currículos; divergência conhecida e decidida se registra no diagnóstico e se respeita, não se "corrige" por conta própria. Sexto, competência comportamental genérica, como "proatividade" e "relacionamento interpessoal", ocupa linhas sem dizer nada verificável; ela sai ou vira fato, como inventário organizado e divergência corrigida, que prova organização melhor que o adjetivo.
+
+O diagnóstico também nomeia o que está forte e deve ser preservado: no exemplo, a separação entre vivência observacional e conteúdo de curso já estava feita nas versões, o estudo comparativo com número de peças e tempos estava quantificado, e cada versão já tinha objetivo próprio. Diagnóstico que só lista defeito induz reescrita total e perda do que funcionava. O trabalho é cirúrgico: corrigir o errado, padronizar o inconsistente, promover a evidência escondida e cortar o que dilui.
+
+## 7. Arquitetura do documento: coluna única e seções que a máquina reconhece
+
+O currículo ATS perfeito é um documento de coluna única, de cima para baixo, sem tabela, sem imagem, sem ícone, sem caixa de texto, sem cabeçalho e sem rodapé de página, e sem foto. Cada proibição tem um motivo de leitura. Tabela faz o extrator ler célula a célula numa ordem que nem sempre é a visual, e competência pode parar colada na empresa errada. Caixa de texto e coluna lateral são lidas fora de sequência ou ignoradas, dependendo do sistema. Ícone de telefone ou de e-mail substitui a palavra que a máquina procura, e contato sem rótulo pode não ser reconhecido como contato. Cabeçalho e rodapé repetem texto em toda página e poluem a extração, às vezes com o nome da pessoa no meio da experiência. Foto não é lida, pesa no arquivo e, em vários processos, é dado que a empresa prefere não receber na triagem. O visual que sobra é tipografia limpa: nome grande, título da função, contato em linha, títulos de seção claros e espaçamento consistente. Simples aqui não é pobre; é o formato que sobrevive a qualquer extrator.
+
+As seções são sempre as mesmas, com nomes padrão, nesta ordem: Resumo, Competências, Experiência, Formação, Cursos, Idiomas e Projetos. Nome padrão importa porque o sistema classifica trechos do currículo procurando esses títulos; título criativo, como "Minha jornada" ou "Onde já brilhei", não é reconhecido como experiência e pode fazer a seção inteira cair num campo genérico ou sumir da ficha do candidato. Seção sem conteúdo para aquela versão simplesmente não aparece, em vez de aparecer vazia. Projetos entra quando há projeto relevante para a função, como estudo técnico, trabalho de conclusão ou projeto de curso com resultado; projeto escolar antigo sem relação com a função fica fora da versão direcionada e pode ficar na completa, se houver espaço.
+
+O topo do documento segue ordem fixa: nome completo da pessoa, função desejada como título logo abaixo, e linha de contato com cidade e estado, telefone, e-mail e link profissional quando houver, separados por barra vertical ou hífen, em texto puro. Um objetivo por versão: o título diz uma função, a que aquela versão persegue. Currículo que anuncia quatro funções ao mesmo tempo diz ao recrutador que a pessoa aceita qualquer coisa e ao ATS que nenhuma palavra-chave é a principal. A exceção é a versão completa de banco de talentos, tratada na seção 12, e mesmo ela declara as frentes de forma organizada, não como lista de desejos.
+
+O Resumo é um parágrafo curto, de três a cinco frases, que diz formação ou experiência principal, contexto mais relevante, competência central da função e disponibilidade ou condição importante quando houver, como registro profissional ativo ou aceitação de mudança. Resumo não é lista de adjetivos nem repetição das competências; é a frase que o recrutador lê para decidir se continua, e contém, naturalmente, as duas ou três palavras-chave mais importantes da função. Competências vem logo depois, em seção própria, porque é a seção que a busca por palavra-chave mais usa e a que o recrutador varre em segundos. Experiência lista os vínculos da mais recente para a mais antiga, cada um com cargo, empresa, cidade quando relevante, período e marcadores de atividade e resultado. Formação lista diploma e qualificação com instituição e período. Cursos lista aperfeiçoamento e curso complementar relevante, sem carga horária. Idiomas diz idioma e nível real, com o qualificador de uso quando ele for o fato importante, como leitura técnica. Projetos fecha, quando entra.
+
+Datas seguem um formato só no documento inteiro: mês e ano, MM/AAAA, como 07/2025 a 12/2026. Experiência encerrada mostra início e fim; experiência atual mostra início e a palavra "atual". Formação concluída mostra o período ou o ano de conclusão no mesmo padrão visual das demais datas, sem misturar "2021 a 2023" num lugar e "05/2023 a 11/2023" noutro sem critério: o critério é ter o mês quando ele é conhecido e relevante, e declarar no diagnóstico quando só o ano é conhecido, em vez de inventar mês. Data consistente não é frescura; é o que permite ao sistema calcular tempo de experiência sem errar e ao recrutador conferir a linha do tempo sem tropeçar. Lacuna de tempo entre vínculos não se esconde esticando data: data é fato, e período sem vínculo se explica na conversa, não se maquia no papel.
+
+Extensão: uma página para quem tem pouca experiência formal, duas no máximo para trajetória mais longa, sem espremer fonte nem margem para caber. Fonte comum, corpo legível, margem normal. Currículo que precisa de terceira página para dizer o essencial está dizendo coisa demais para aquela função, e o corte se faz por relevância, não por tamanho de letra.
+
+## 8. Competências com qualificador: dizer exatamente de onde vem cada uma
+
+Competência sem origem é afirmação solta. Por isso, nesta skill, toda competência entra na seção própria com o qualificador junto, dizendo em que contexto ela foi exercida ou aprendida. Os qualificadores padrão são poucos e precisos. Aplicação no ambiente de trabalho, para o que foi usado de verdade na rotina, como no exemplo "5S (aplicação no ambiente de trabalho)". Estágio, entre parênteses, para o que foi feito como estagiário, com a autonomia que estágio tem. Conteúdo do curso, para o que foi praticado em curso com certificado, nomeando o curso e a instituição. Vivência, em bloco separado, para o que foi acompanhado por observação, sem execução. Experiência anterior, para ferramenta ou atividade de vínculo passado que continua válida como competência, datada quando isso importa.
+
+A separação entre vivência e execução é o coração honesto desta skill, principalmente para quem está começando. No exemplo preenchido de Gabriel, a vivência na oficina central de uma siderúrgica, acompanhando por observação e por perguntas à equipe as atividades de manutenção, montagem e soldagem de estruturas industriais, entra como bloco de vivência, com esse nome. Já a soldagem com eletrodo revestido E6013 e E7018 nas posições praticadas e o oxicorte básico entram como conteúdo do curso de aperfeiçoamento concluído com certificado, porque foi lá que a mão executou. E o estudo comparativo de corte plasma contra oxicorte, com coleta e análise de dados de 280 peças, entra como competência técnica executada, porque foi trabalho dele, apresentado como conclusão do programa. Três origens diferentes, três qualificadores diferentes, nenhuma inflada. O recrutador que lê isso sabe exatamente o que a pessoa fez, o que viu de perto e o que aprendeu em curso, e essa clareza, para função de entrada, vale mais que uma lista longa de verbos fortes sem lastro.
+
+Competência comportamental genérica não entra como adjetivo solto. "Proatividade", "boa comunicação" e "trabalho em equipe" são frases que todo currículo tem e nenhum recrutador consegue verificar. Quando houver fato, escreve-se o fato: inventário de mais de 120 itens ligados a 28 pessoas, com divergências encontradas e corrigidas, prova organização e atenção a estoque melhor que qualquer adjetivo, e ainda carrega palavra-chave real, inventário e controle de ferramentas. Quando não houver fato, a linha sai e o espaço vai para competência técnica com evidência. Isso vale também para ferramenta de informática: lista-se o que a pessoa usa de verdade, com o contexto, como planilha eletrônica com curso intermediário concluído ou desenho assistido por computador com experiência anterior na função, em vez de enfileirar nome de programa conhecido de ouvir falar.
+
+## 9. Matriz competência × evidência × versão
+
+A matriz é a tabela de controle que impede a skill de afirmar o que não pode e de esquecer o que pode. Cada linha é uma competência candidata. As colunas são: a competência, na terminologia que o mercado e o anúncio usam; a evidência, que é a linha do currículo base, a declaração ou o documento que sustenta a competência, citada de forma rastreável; o qualificador, conforme a seção 8; e as versões em que a competência entra, marcadas uma a uma. Competência sem evidência não entra em versão nenhuma e vira pergunta exata ou lacuna declarada. Evidência sem competência correspondente é oportunidade perdida e entra na matriz para ser promovida. Competência que entra numa versão e não noutra é decisão de ênfase registrada, não esquecimento.
+
+Exemplo preenchido, resumido, com as frentes de Gabriel. Soldagem com eletrodo revestido E6013 e E7018, evidência no curso de aperfeiçoamento concluído com certificado em 11/2026, qualificador conteúdo do curso, entra nas versões soldador, caldeireiro e completa, e como curso na versão mecânico. Oxicorte básico, mesma evidência e mesmo qualificador, mesmas versões. Acompanhamento de manutenção, montagem e soldagem de estruturas industriais, evidência no vínculo de jovem aprendiz encerrado em 12/2026, qualificador vivência por observação, entra em mecânico, soldador, caldeireiro e completa, sempre como vivência, nunca como execução. Estudo comparativo de corte plasma CNC contra oxicorte em 280 peças, evidência no trabalho de conclusão apresentado em 12/2026, qualificador executado, entra em todas as versões, com ênfase maior em caldeireiro e mecânico. Metodologia 5S, evidência na aplicação no ambiente de trabalho durante o vínculo, qualificador aplicação, entra em todas. Controle de inventário de ferramentas e consumíveis em planilhas, evidência na atividade executada no vínculo, entra em todas, com destaque onde organização de estoque for requisito. Preparo de soluções, titulação, destilação e espectrofotometria, evidência na formação técnica e no estágio em laboratório, qualificador estágio e formação, entra forte na versão químico e resumido na completa. Desenho técnico em AutoCAD, evidência na experiência anterior como desenhista em topografia, entra em mecânico, caldeireiro e completa. Inglês intermediário com boa leitura técnica, evidência na declaração vigente da pessoa, entra em todas, sempre intermediário. E as negativas também moram na matriz, como linhas de ausência declarada: sem MIG/MAG, sem TIG, sem NR10, sem NR35, sem carteira de motorista, sem diploma de técnico em mecânica e sem registro correspondente. Linha de ausência é o que impede a palavra-chave do anúncio de entrar por descuido numa versão futura.
+
+A matriz vive fora do currículo, como documento de trabalho e de entrega junto do pacote. Ela é a fonte que a próxima versão consulta antes de escrever, e é contra ela que a auditoria de fidelidade da seção 15 confere cada frase. Quando a pessoa aprende algo novo, conclui curso ou declara fato novo, a matriz se atualiza primeiro e as versões se regeneram a partir dela, em vez de cada arquivo ser editado na mão até divergirem entre si, que é como contradição de nível de idioma nasce.
+
+## 10. Palavras-chave do anúncio: terminologia dele, atividade sua
+
+Palavra-chave boa é a que o recrutador digita na busca e a pessoa sustenta na entrevista. A regra de entrada tem três condições juntas: a palavra corresponde a atividade real documentada na matriz; ela entra escrita na terminologia do anúncio, porque é essa grafia que a busca procura; e ela entra natural na frase, dentro de resumo, competência ou marcador de experiência, nunca em lista escondida, texto branco, rodapé de palavras ou repetição forçada. Terminologia do anúncio significa, por exemplo, que se o anúncio diz "soldagem com eletrodo revestido" e o currículo dizia só "solda elétrica", a frase passa a dizer "soldagem com eletrodo revestido", porque é o mesmo fato com o nome que a busca usa. Se o anúncio diz "controle de estoque" e a atividade real foi controle de inventário de ferramentas em planilhas, escreve-se a atividade com as duas expressões ligadas de forma verdadeira, como "controle de inventário de ferramentas e consumíveis (controle de estoque do setor) em planilhas", desde que o setor seja mesmo o contexto. O que não se faz é trocar o fato pelo termo: inventário de ferramentas não vira "gestão de almoxarifado" se a pessoa não geriu almoxarifado, e limpeza de equipamento não vira "manutenção preventiva" se não houve plano de manutenção.
+
+Sigla e nome por extenso entram juntos na primeira ocorrência quando os dois são buscáveis, como no exemplo de metodologia de organização do ambiente de trabalho citada pela sigla consagrada, ou processo citado pela sigla e pelo nome. Isso ajuda a busca nos dois sentidos sem repetir a palavra à toa. Número e código técnico se escrevem na forma correta e buscável: eletrodo é E6013 e E7018, posição de soldagem é a que foi praticada, equipamento é o que foi usado. Erro de grafia em termo técnico é dupla perda: não casa com a busca e sinaliza desconhecimento, como mostrou o diagnóstico da seção 6.
+
+Densidade não é meta. A palavra central da função aparece no título, no resumo, na seção de competências e no marcador de experiência onde a atividade aconteceu, porque é nesses lugares que ela naturalmente mora. Repetir além disso não melhora busca nenhuma conhecida e piora a leitura humana, que é a etapa seguinte. Currículo otimizado para robô e ilegível para gente só troca o ponto da eliminação.
+
+## 11. Vaga real: direcionar sem inventar aderência
+
+Quando há anúncio de vaga real, o trabalho muda de versão geral para versão direcionada, e o primeiro passo é ler o anúncio inteiro e extrair dele duas listas separadas: requisitos obrigatórios, os que o anúncio apresenta como exigência, e requisitos desejáveis, os que ele apresenta como diferencial. Confundir os dois distorce tudo: desejável ausente não elimina e não vira lacuna grave; obrigatório ausente é fato central da candidatura e precisa aparecer como tal na análise, mesmo quando a decisão é candidatar assim mesmo, porque função de entrada às vezes chama quem está perto do requisito. O anúncio também se lê quanto a função, local, tipo de contrato, escala e qualquer condição que mude o currículo, como disponibilidade para mudança ou para turno, que só entram no resumo se forem verdadeiras e declaradas.
+
+Cada requisito, obrigatório e desejável, se classifica em três estados, com a linha que sustenta a classificação. Comprovado: há evidência na matriz, e cita-se a evidência, por exemplo requisito "soldagem com eletrodo revestido E7018", comprovado, conteúdo do curso concluído com certificado. Parcial: há evidência vizinha que cobre parte do requisito, e diz-se qual parte cobre e qual falta, por exemplo requisito "experiência em caldeiraria", parcial, vivência por observação em oficina de caldeiraria e solda e curso de soldagem, sem execução produtiva em caldeiraria. Ausente: não há evidência, e escreve-se ausente sem rodeio, por exemplo requisito "NR35", ausente, curso não realizado. Classificação sem a linha que sustenta é opinião; com a linha, é conferível pela pessoa e pelo auditor.
+
+Com a classificação pronta, escolhe-se a versão-base, a versão por função mais próxima da vaga, e reorganiza-se a partir dela: título com a função do anúncio quando ela corresponde à função real perseguida, resumo reescrito para aquela vaga com as palavras comprovadas, competências reordenadas com as do anúncio primeiro, sempre com qualificador, e marcadores de experiência reordenados para o relevante aparecer antes, sem apagar fato importante nem inventar marcador novo. Reorganizar é mudar ordem, ênfase e terminologia verdadeira; não é criar atividade, subir verbo nem esconder lacuna obrigatória atrás de palavra parecida.
+
+A entrega da vaga real são duas peças inseparáveis: o currículo direcionado e a análise de lacunas daquela vaga, com a classificação requisito a requisito. Nunca se afirma aderência, encaixe ou chance sem ter comparado com o anúncio lido por inteiro, e mesmo com a comparação feita, afirma-se a classificação, não uma probabilidade. Dizer "você atende 80% da vaga" sem mostrar requisito a requisito é número inventado com aparência de análise. O que se diz é: estes obrigatórios estão comprovados, estes estão parciais com esta evidência, estes estão ausentes, e estas são as perguntas cuja resposta mudaria a classificação. A decisão de candidatar com lacuna obrigatória é da pessoa, informada pela análise, e em processo automático segue os portões da skill de vagas, conforme a seção 16.
+
+## 12. Versões por função: um currículo por frente, todos verdadeiros
+
+Quem tem mais de uma frente de trabalho não usa um currículo só para tudo, porque o recrutador lê os primeiros segundos procurando a palavra da vaga dele, e o ATS busca a palavra da função anunciada. O método mantém uma versão por função, todas geradas da mesma matriz, mudando título, resumo, ordem das competências e ênfase dos marcadores, nunca os fatos. Versão nova de função nova nasce da matriz, não de copiar e colar a versão vizinha e trocar o título, que é como competência da outra frente vaza para onde não pertence.
+
+Exemplo preenchido, as versões de Gabriel. Versão A, técnico em química, para laboratório, controle de qualidade, operação de estação de tratamento e função química, com o registro profissional ativo de nível médio em destaque no resumo e na formação, e as competências de laboratório primeiro. Versão B, mecânico, para manutenção mecânica e auxiliar de mecânico, com a vivência de oficina, o curso profissionalizante de mecânica de manutenção industrial e o inventário em primeiro plano, deixando claro que o curso é profissionalizante, não diploma de técnico em mecânica. Versão C, soldador, para soldagem com eletrodo revestido e ajudante de solda, com o conteúdo do curso de soldagem e oxicorte primeiro e a vivência de oficina como bloco separado. Versão D, caldeireiro, para caldeiraria, montagem e serralheria, com o estudo de corte plasma, a vivência e o desenho técnico em destaque, sem afirmar execução produtiva em caldeiraria que não houve. Versão completa, só para vaga ampla, banco de talentos geral ou portal que aceita um arquivo único, reunindo as frentes de forma organizada e assumindo que ela é menos afiada para qualquer vaga específica.
+
+Cada versão carrega data de geração no controle interno, fora do documento, e a matriz registra qual versão foi enviada para qual vaga quando há processo automático. Quando um fato muda, como conclusão de curso, fim de vínculo ou correção de nível de idioma, todas as versões afetadas se regeneram no mesmo ciclo e a antiga sai de circulação, porque versão velha em portal continua sendo enviada com fato errado. Isso vale com força para perfil cadastrado em portal de vagas: se o portal envia o currículo e o perfil que estão cadastrados nele, e não o arquivo anexado, é esse cadastro que precisa estar igual à matriz, campo a campo, antes da candidatura. Perfil que importou o currículo e inventou nível de idioma ou transformou curso em diploma é divergência a corrigir com autorização da pessoa, não a repetir em candidatura nova.
+
+## 13. Produção do arquivo: PDF que se lê, nome que se entende
+
+O formato de envio é PDF, um arquivo só, com texto selecionável de verdade, nunca imagem de texto. As fontes vão incorporadas ao arquivo e são fontes comuns, para abrir igual em qualquer sistema. O PDF é etiquetado, com estrutura lógica de títulos e parágrafos, porque etiqueta é o que ajuda sistema de triagem e leitor de tela a entender onde começa cada seção. Os metadados levam só título e autor: título com nome e função, autor com o nome da pessoa, e nada além disso, sem nome de programa, sem nome de modelo alheio, sem comentário herdado. Arquivo com senha, protegido contra cópia ou com texto bloqueado não se envia, porque proteção que impede extração impede exatamente a leitura que o ATS precisa fazer.
+
+O nome do arquivo é parte da entrega e segue padrão sem acento, sem espaço e sem caractere especial: Nome_CV_Funcao.pdf, com o primeiro nome ou nome e sobrenome da pessoa, a sigla CV e a função daquela versão, como no padrão ilustrativo Nome_CV_Soldador.pdf. Nome de arquivo como "curriculo final final2.pdf" ou "documento (3).pdf" sinaliza descuido antes da primeira linha e ainda pode quebrar em sistema que não aceita espaço ou acento no anexo. Uma candidatura, um arquivo: não se anexam duas versões, nem currículo mais certificados, salvo quando o anúncio pede documento específico, caso em que cada documento vai nomeado pelo que é.
+
+DOCX só se produz e se envia quando o anúncio ou o portal pede explicitamente esse formato, ou quando a pessoa precisa editar o arquivo ela mesma. Fora isso, DOCX é risco: abre diferente em cada programa, desmonta espaçamento e pode expor controle de alterações e comentários esquecidos. Quando o DOCX for pedido, ele nasce do mesmo conteúdo do PDF, em coluna única, sem tabela nem caixa de texto, com estilos simples de título e parágrafo, e passa pela mesma conferência de extração, porque sistema que lê DOCX também extrai texto em ordem.
+
+## 14. Conferência final do arquivo: extrair de volta e ler como o robô
+
+Currículo produzido não se declara pronto pela tela. Antes da entrega, extrai-se o texto do PDF final do modo mais simples e lê-se o resultado de cima a baixo, conferindo cinco coisas. Ordem: nome, título, contato e seções aparecem na sequência do documento, sem frase colada de outra parte. Completude: nenhuma seção, marcador ou linha de contato sumiu na extração. Acento e caractere: palavras acentuadas, sigla e código técnico saem íntegros, sem caractere trocado nem espaço comido entre palavras. Data: todos os períodos saem no formato MM/AAAA e na ordem recente para antigo dentro de experiência. Contato: telefone e e-mail saem como texto contínuo e reconhecível, sem quebra no meio. Se a extração simples lê o currículo inteiro na ordem certa, qualquer extrator mais sofisticado também lê; se ela tropeça, corrige-se a produção, não se culpa o sistema da empresa.
+
+Na mesma conferência visual, abre-se o PDF página a página como o recrutador vai abrir: sem corte de margem, sem página em branco sobrando, sem título de seção órfão no pé da página com o conteúdo na seguinte, sem marcador quebrado de forma feia. Conferência visual e conferência de extração são duas leituras diferentes e as duas são obrigatórias, porque o documento precisa funcionar para a máquina que tria e para a pessoa que decide. O resultado das duas entra no diagnóstico como conferência própria do executor, declarada como tal, sem se apresentar como auditoria independente, que é outra peça, da seção 15.
+
+## 15. Auditoria independente de fidelidade e leitura como recrutador
+
+Quem escreve o currículo não audita o próprio currículo. A auditoria de fidelidade é feita por agente ou pessoa separada de quem produziu, frase a frase, contra o currículo base e as declarações da pessoa. Cada frase do currículo final precisa apontar para a sua fonte: esta competência vem desta linha da matriz, este número vem desta declaração, esta data vem deste documento. Frase sem fonte sai ou vira pergunta. Verbo que subiu de nível, qualificador que sumiu, número arredondado, data esticada e palavra-chave sem atividade são os achados clássicos dessa leitura, e cada achado corrige o documento e, quando revela regra que faltava, registra a regra na matriz ou nesta skill, para o erro não voltar na próxima versão.
+
+Junto da fidelidade, o auditor faz a avaliação crítica como recrutador: lê o currículo como quem tem a vaga aberta e pouco tempo, e diz onde pararia de ler, o que não entendeu, que afirmação pediria prova, que lacuna chamaria atenção e o que está forte de verdade. Essa avaliação é qualitativa e fundamentada no texto, sem nota, sem percentual de aderência e sem probabilidade de chamada inventada. Nota sem método é chute com aparência de medida, e probabilidade de entrevista depende de fatores que ninguém nesta mesa controla. O que o recrutador simulado entrega é leitura: primeira impressão em segundos, clareza da função, credibilidade dos qualificadores e perguntas que a entrevista faria a partir daquele papel. Se a leitura levanta pergunta que o currículo devia ter respondido, corrige-se o currículo; se levanta pergunta que só a pessoa responde, ela entra nas perguntas exatas.
+
+Sem auditor separado disponível no momento, o pacote se entrega declarado como não auditado e pendente de auditoria, nunca como pronto auditado. Conferência de extração e leitura de volta do executor são verificação da produção, não auditoria, e não substituem o olhar de quem não escreveu.
+
+## 16. Integração com a candidatura automática de vagas
+
+Esta skill não trabalha sozinha quando a pessoa usa candidatura automática. A skill de vagas automáticas, `job_vacancy_triage`, tria anúncio, aplica portões de elegibilidade, régua de distância e script de pretensão, candidata com o currículo certo para a função e registra tudo. Esta skill de currículo é a fornecedora dela: é aqui que as versões por função nascem verdadeiras e legíveis, e é a matriz daqui que diz qual versão serve para qual função e o que cada uma pode afirmar.
+
+A integração acontece em três momentos. No onboarding da candidatura automática, quando a pessoa entra no sistema, pede-se o currículo base e as qualificações dela, roda-se esta skill inteira, auditoria técnica, diagnóstico, matriz e versões por função, e só então a triagem começa, usando esses currículos ATS como os arquivos oficiais de candidatura. Começar a candidatar com o currículo que a pessoa tinha, sem passar por aqui, é automatizar o envio do problema. No dia a dia, quando a triagem encontra vaga alinhada, ela escolhe a versão pela função conforme a matriz; quando a vaga é importante ou específica o bastante para merecer direcionamento, esta skill produz a versão direcionada com análise de lacunas da seção 11, e a triagem candidata com ela, respeitando os portões dela, inclusive o de não candidatar quando requisito obrigatório ausente for desqualificador definido pela pessoa. Na manutenção, fato novo declarado em formulário de candidatura, curso concluído ou correção de perfil entra primeiro na matriz e nas versões, e a triagem passa a usar a versão regenerada, para resposta dada uma vez não ser reperguntada nem contradita pelo currículo seguinte.
+
+Referência recíproca: a skill de vagas aponta para esta skill no onboarding — na fonte única, o [projeto 001 de triagem de vagas](../PROJETOS/001-triagem-de-vagas/SKILL.md), e na ponte da biblioteca, [`job_vacancy_triage`](../PROJETOS/008-biblioteca-de-skills/SKILLS/job_vacancy_triage/SKILL.md) — dizendo que o currículo base é pedido na entrada, que as versões por função nascem aqui e que a triagem candidata usando o currículo ATS gerado aqui. Quem mudar um dos lados confere o outro no mesmo ciclo, para a integração não virar referência morta.
+
+## 17. Exemplo preenchido completo: do diagnóstico à pergunta exata
+
+Exemplo preenchido, com dados de Gabriel marcados como exemplo, mostrando o pacote inteiro em miniatura para a função de soldador. Entrada: os cinco currículos base em PDF, função desejada soldador, sem anúncio específico. Auditoria técnica: coluna única, texto selecionável, etiquetado, duas páginas, base boa. Diagnóstico de conteúdo: inglês avançado nos arquivos contra intermediário vigente, corrigir em todas as versões; eletrodo grafado errado em duas versões, corrigir para E6013; datas de formação só com ano, padronizar; objetivo múltiplo só na completa, manter fora da versão soldador; lista comportamental genérica, substituir por fato de inventário. Matriz resumida: a da seção 9, com vivência, conteúdo do curso e executado separados, e negativas declaradas de MIG/MAG, TIG, NR10, NR35 e carteira de motorista.
+
+O currículo da versão soldador, em texto corrido de exemplo, ficaria assim na estrutura: nome da pessoa, título Soldador, linha de contato com cidade e estado, telefone e e-mail. Resumo dizendo jovem aprendiz de mecânica de manutenção industrial em oficina central de caldeiraria e solda, com vivência por observação em manutenção, montagem e soldagem de estruturas industriais, curso de aperfeiçoamento em soldagem com eletrodo revestido E6013 e E7018 e oxicorte básico concluído com certificado, e estudo comparativo de corte plasma contra oxicorte em 280 peças apresentado como conclusão do programa. Competências com bloco de vivência separado, bloco de conteúdo do curso com posições praticadas, competências técnicas executadas com 5S em aplicação no ambiente de trabalho, inventário em planilhas e análise de dados do estudo, e ferramentas com desenho técnico de experiência anterior. Experiência da mais recente para a mais antiga, com marcadores de verbo conservador. Formação com curso profissionalizante e formação técnica, sem transformar um no outro. Cursos com soldagem e oxicorte e planilha eletrônica intermediária, sem carga horária. Idiomas com inglês intermediário e boa leitura técnica. Projetos com o estudo de corte plasma detalhado em números conferidos, corte em média seis vezes e acabamento quatro vezes mais rápidos no plasma, sem prometer o que o estudo não mediu.
+
+Análise de lacunas dessa versão, sem anúncio, contra a função em geral: experiência produtiva de soldagem em empresa, ausente, a prática é de curso; processo MIG/MAG e TIG, ausentes, não praticados; passe de raiz, parcial, com dificuldade declarada e em desenvolvimento; normas regulamentadoras de trabalho em altura e eletricidade, ausentes, cursos não realizados; carteira de motorista, ausente. Perguntas exatas que fechariam lacunas se a resposta for sim: você já soldou alguma peça fora de curso, em casa, em oficina ou ajudando alguém, e com qual eletrodo e posição? Você tem algum certificado além do curso de soldagem e oxicorte que não está no currículo base? Você pretende fazer curso de MIG/MAG ou de norma regulamentadora, e em que prazo, para eu registrar como plano e não como competência? Cada resposta entra na matriz com evidência e qualificador, ou a lacuna fica declarada e o currículo segue verdadeiro sem ela.
+
+## 18. Placeholders para outra pessoa adaptar
+
+Para usar sem os dados do exemplo, troca-se cada campo abaixo e mantém-se o método. Nome e contato que vão no currículo de verdade, nunca nesta skill: [NOME], [CIDADE E ESTADO], [TELEFONE], [E-MAIL], [LINK PROFISSIONAL]. Funções que o currículo cobre, uma versão para cada: [LISTA DE FUNÇÕES]. Formação real, com instituição e período: [DIPLOMAS E QUALIFICAÇÕES]. Registro profissional, se houver, e nível dele: [REGISTRO OU NENHUM]. O que não tem e não pode ser afirmado: [DIPLOMAS, REGISTROS, CERTIFICADOS, PROCESSOS, NORMAS E HABILITAÇÕES QUE NÃO POSSUI]. Experiência executada, experiência de estágio, conteúdo de curso e vivência por observação, separados: [EXECUTADO], [ESTÁGIO], [CURSO], [VIVÊNCIA]. Resultados com número conferido e fonte do número: [RESULTADOS E FONTE]. Idioma e nível real, com qualificador de uso: [IDIOMA E NÍVEL]. Ferramentas usadas de verdade, com contexto: [FERRAMENTAS]. Projetos relevantes por função: [PROJETOS]. Disponibilidade e condições verdadeiras que podem ir ao resumo: [DISPONIBILIDADE, MUDANÇA, TURNO]. Versões por função e quando usar cada uma: [VERSÕES]. Anúncio da vaga, quando houver: [TEXTO COMPLETO DO ANÚNCIO].
+
+Com os placeholders preenchidos, monta-se a matriz antes de escrever qualquer versão, audita-se o arquivo base e só depois se produz o PDF. Inverter a ordem, escrever o currículo bonito primeiro e procurar evidência depois, é como afirmação sem fonte nasce.
+
+## 19. Checklist de entrega
+
+Antes de declarar o pacote pronto, confere-se item a item. Entrada registrada: currículo base, função desejada e anúncio, quando houver, lidos por inteiro. Auditoria técnica feita: extração em modos comparada, fontes, imagens, metadados e ordem de leitura conferidos, com o que está certo também registrado. Diagnóstico de conteúdo feito: contradição, afirmação sem evidência, evidência sem afirmação, excesso e erro de termo procurados letra por letra. Matriz completa: toda competência com evidência, qualificador e versões, e negativas declaradas registradas. Documento na arquitetura: coluna única, sem tabela, imagem, ícone, caixa, cabeçalho, rodapé e foto, seções padrão na ordem, um objetivo por versão, datas MM/AAAA, experiência da recente para a antiga. Competências com qualificador junto e vivência separada de execução. Palavra-chave só com atividade real, na terminologia do anúncio, natural na frase. Sem carga horária, sem dado pessoal desnecessário, sem "qualificado" ou "habilitado" sem comprovação. Arquivo conferido: PDF de texto selecionável, fontes incorporadas, etiquetado, metadados só título e autor, nome Nome_CV_Funcao.pdf sem acento nem espaço, um arquivo só, DOCX apenas se pedido. Extração de volta lida e conferência visual página a página feita, sem corte nem página em branco. Lacunas classificadas e perguntas exatas escritas. Auditoria independente de fidelidade feita por quem não escreveu, com leitura como recrutador sem nota inventada, ou pacote declarado não auditado e pendente. Integração registrada: versão entregue à triagem automática quando houver, e referência recíproca conferida na skill de vagas.
+
+## 20. Limites honestos e manutenção
+
+Esta skill elimina a eliminação por ilegibilidade e a eliminação por afirmação falsa, que são as duas que estão sob controle de quem escreve. Ela não controla quantas pessoas se candidataram, se a vaga já foi preenchida por indicação, se o recrutador prefere outro perfil, nem se o sistema da empresa usa critério que nenhum currículo enxerga. Currículo perfeito em vaga errada continua sendo vaga errada, e é por isso que a integração com a triagem importa: função alinhada, requisito obrigatório atendido e régua de distância decidem onde o currículo vai; esta skill decide o que ele diz quando chega lá.
+
+Manutenção é parte do método. Fato novo entra na matriz no mesmo ciclo em que é declarado, versões afetadas se regeneram juntas, perfil cadastrado em portal se confere contra a matriz e divergência se corrige com autorização. Erro encontrado em auditoria vira regra registrada na matriz ou nesta skill, no lugar que será consultado antes da próxima versão, porque erro que não vira regra se repete com outro nome. E a cada mudança de função desejada, o ciclo recomeça pela matriz, não pelo arquivo antigo: o currículo é a saída, a matriz é a fonte, e quem guarda a fonte nunca precisa reconstruir a verdade a partir do PDF.
+
+---
+
+<!-- Entrada 12 de 28 · Origem: PROJETOS/009-salvos-do-instagram/SKILL.md -->
 
 ---
 name: salvos-do-instagram
@@ -1424,7 +1602,7 @@ A API pode não retornar todos os salvos; o restante depende de acesso logado e 
 
 ---
 
-<!-- Entrada 12 de 27 · Origem: PROJETOS/010-curriculos-e-perfis/SKILL.md -->
+<!-- Entrada 13 de 28 · Origem: PROJETOS/010-curriculos-e-perfis/SKILL.md -->
 
 ---
 name: curriculos-e-perfis
@@ -1525,7 +1703,7 @@ Método organiza coerência e verdade do perfil; não promete entrevista nem con
 
 ---
 
-<!-- Entrada 13 de 27 · Origem: PROJETOS/011-eficiencia-de-token/SKILL.md -->
+<!-- Entrada 14 de 28 · Origem: PROJETOS/011-eficiencia-de-token/SKILL.md -->
 
 ---
 name: eficiencia_token
@@ -1653,7 +1831,7 @@ Repare no que o exemplo prova e no que não prova: prova que, naquela janela e n
 
 ---
 
-<!-- Entrada 14 de 27 · Origem: PROJETOS/012-agente-de-especificacao/SKILL.md -->
+<!-- Entrada 15 de 28 · Origem: PROJETOS/012-agente-de-especificacao/SKILL.md -->
 
 ---
 name: agente-especificacao
@@ -1833,7 +2011,7 @@ Se o dono quiser medir se o portão ajuda: defina uma janela com data de início
 
 ---
 
-<!-- Entrada 15 de 27 · Origem: PROJETOS/013-retencao-de-conhecimento/SKILL.md -->
+<!-- Entrada 16 de 28 · Origem: PROJETOS/013-retencao-de-conhecimento/SKILL.md -->
 
 ---
 name: retencao-de-conhecimento
@@ -1974,7 +2152,7 @@ E o contraste que mantém a fila leve: a lista de "10 plantas fáceis para apart
 
 ---
 
-<!-- Entrada 16 de 27 · Origem: PROJETOS/014-engenharia-reversa-de-video-e-qa/SKILL.md -->
+<!-- Entrada 17 de 28 · Origem: PROJETOS/014-engenharia-reversa-de-video-e-qa/SKILL.md -->
 
 ---
 name: engenharia-reversa-de-video
@@ -2158,7 +2336,7 @@ O QA do vídeo produzido confere, antes da entrega: **render técnico** — ffpr
 
 ---
 
-<!-- Entrada 17 de 27 · Origem: PROJETOS/015-organizacao-de-conversas/SKILL.md -->
+<!-- Entrada 18 de 28 · Origem: PROJETOS/015-organizacao-de-conversas/SKILL.md -->
 
 ---
 name: organizacao-de-conversas
@@ -2291,7 +2469,7 @@ Exemplo de transbordo com esse mapa: a pessoa pergunta no chat da loja quanto fa
 
 ---
 
-<!-- Entrada 18 de 27 · Origem: PROJETOS/016-academia-de-desenvolvimento/SKILL.md -->
+<!-- Entrada 19 de 28 · Origem: PROJETOS/016-academia-de-desenvolvimento/SKILL.md -->
 
 ---
 name: academia-de-desenvolvimento
@@ -2440,7 +2618,7 @@ E o contraste que mostra o critério fechado funcionando: um curso excelente de 
 
 ---
 
-<!-- Entrada 19 de 27 · Origem: PROJETOS/017-ferramentas-complementares/SKILL.md -->
+<!-- Entrada 20 de 28 · Origem: PROJETOS/017-ferramentas-complementares/SKILL.md -->
 
 ---
 name: ferramentas-complementares
@@ -2587,7 +2765,7 @@ Repare no que o registro torna revisável: se a capa tivesse sido roteada para m
 
 ---
 
-<!-- Entrada 20 de 27 · Origem: PROJETOS/018-checklist-por-projeto/SKILL.md -->
+<!-- Entrada 21 de 28 · Origem: PROJETOS/018-checklist-por-projeto/SKILL.md -->
 
 ---
 name: checklist-por-projeto
@@ -2723,7 +2901,7 @@ O painel guarda estado de projeto, não dado pessoal: nada de documento, telefon
 
 ---
 
-<!-- Entrada 21 de 27 · Origem: PROJETOS/019-vigia-de-estado/SKILL.md -->
+<!-- Entrada 22 de 28 · Origem: PROJETOS/019-vigia-de-estado/SKILL.md -->
 
 ---
 name: vigia-de-estado
@@ -2887,7 +3065,7 @@ A instalação está pronta quando: a superfície está mapeada com via oficial 
 
 ---
 
-<!-- Entrada 22 de 27 · Origem: PROJETOS/020-script-na-frente-agente-supervisiona/SKILL.md -->
+<!-- Entrada 23 de 28 · Origem: PROJETOS/020-script-na-frente-agente-supervisiona/SKILL.md -->
 
 ---
 name: script-na-frente-agente-supervisiona
@@ -3055,7 +3233,7 @@ A instalação está pronta quando: cada superfície tem regra fixa escrita e fo
 
 ---
 
-<!-- Entrada 23 de 27 · Origem: PROJETOS/021-sobrecarga-de-coordenacao/SKILL.md -->
+<!-- Entrada 24 de 28 · Origem: PROJETOS/021-sobrecarga-de-coordenacao/SKILL.md -->
 
 ---
 name: sobrecarga-de-coordenacao
@@ -3201,7 +3379,7 @@ A correção está pronta quando: o sinal foi nomeado como fato conferível, nã
 
 ---
 
-<!-- Entrada 24 de 27 · Origem: PROJETOS/022-protocolo-de-verificacao/SKILL.md -->
+<!-- Entrada 25 de 28 · Origem: PROJETOS/022-protocolo-de-verificacao/SKILL.md -->
 
 ---
 name: protocolo-de-verificacao
@@ -3329,7 +3507,7 @@ Uma afirmação está pronta quando: número, contagem ou status veio de leitura
 
 ---
 
-<!-- Entrada 25 de 27 · Origem: PROJETOS/023-superficie-nova-e-auditoria/SKILL.md -->
+<!-- Entrada 26 de 28 · Origem: PROJETOS/023-superficie-nova-e-auditoria/SKILL.md -->
 
 ---
 name: superficie-nova-e-auditoria
@@ -3458,7 +3636,7 @@ Uma superfície nova está pronta quando: foi criada e, no mesmo ciclo, registra
 
 ---
 
-<!-- Entrada 26 de 27 · Origem: PROJETOS/024-auditoria-padrao-perfeito/SKILL.md -->
+<!-- Entrada 27 de 28 · Origem: PROJETOS/024-auditoria-padrao-perfeito/SKILL.md -->
 
 ---
 name: auditoria-padrao-perfeito
@@ -3584,7 +3762,7 @@ Um diagnóstico está pronto quando: a coleção foi contada inteira na fonte po
 
 ---
 
-<!-- Entrada 27 de 27 · Origem: PROJETOS/025-estilo-do-dono/SKILL.md -->
+<!-- Entrada 28 de 28 · Origem: PROJETOS/025-estilo-do-dono/SKILL.md -->
 
 ---
 name: estilo-do-dono
