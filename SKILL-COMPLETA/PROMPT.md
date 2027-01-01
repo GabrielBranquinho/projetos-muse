@@ -1,6 +1,6 @@
 # Prompt pronto — Skill completa — Todas as automações e projetos
 
-Este prompt acompanha a [SKILL.md](SKILL.md) desta pasta, o arquivo único com as 27 entradas integrais do repositório (24 projetos ativos + 3 skills integrais da biblioteca 008) e o apêndice das 13 pontes para a fonte única. Ele serve para você dizer ao seu agente qual entrada executar primeiro, com o seu contexto e os seus limites, sem o agente tentar executar tudo ao mesmo tempo nem inventar dado que você não forneceu.
+Este prompt acompanha a [SKILL.md](SKILL.md) desta pasta, o arquivo único com as 32 entradas integrais do repositório (28 projetos ativos + 4 skills integrais da biblioteca 008) e o apêndice das 13 pontes para a fonte única. Ele serve para você dizer ao seu agente qual entrada executar primeiro, com o seu contexto e os seus limites, sem o agente tentar executar tudo ao mesmo tempo nem inventar dado que você não forneceu.
 
 ## Como usar
 
@@ -51,7 +51,7 @@ Comece me mostrando um plano curto do que vai fazer, depois execute passo a pass
 
 ## O que esta skill faz
 
-Ela reúne, num arquivo só, os métodos dos 24 projetos ativos e das 3 skills integrais da biblioteca, com apêndice apontando as 13 pontes para a fonte única: triagem e monitoramento, conteúdo e vídeo, organização e memória, governança do agente, carreira e estudo e as skills individuais de ferramentas. Cada entrada carrega a própria entrevista, passo a passo, portões de aprovação, exemplo preenchido fictício, limites e privacidade. O arquivo único é biblioteca e transporte; a execução é sempre de uma entrada nomeada, e a pasta de origem de cada skill é a fonte que vence em qualquer divergência.
+Ela reúne, num arquivo só, os métodos dos 28 projetos ativos e das 4 skills integrais da biblioteca, com apêndice apontando as 13 pontes para a fonte única: triagem e monitoramento, conteúdo e vídeo, organização e memória, governança do agente, carreira e estudo e as skills individuais de ferramentas. Cada entrada carrega a própria entrevista, passo a passo, portões de aprovação, exemplo preenchido fictício, limites e privacidade. O arquivo único é biblioteca e transporte; a execução é sempre de uma entrada nomeada, e a pasta de origem de cada skill é a fonte que vence em qualquer divergência.
 
 ## Como conferir a resposta e limites
 

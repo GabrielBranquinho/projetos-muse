@@ -1,14 +1,14 @@
 # Projetos — Projetos Muse
 
-Esta é a vitrine da pasta `PROJETOS/`: os 24 projetos ativos e a pasta-ponte 006 (001–025) em tabela, a estrutura que cada pasta segue e como essa estrutura é validada. Cada projeto é um método de automação com agente de IA documentado para outra pessoa reproduzir adaptado à realidade dela: baixe o `SKILL.md` do projeto, anexe ao seu agente e cole o `PROMPT.md` ao lado trocando os placeholders `<...>` pelos seus dados.
+Esta é a vitrine da pasta `PROJETOS/`: os 28 projetos ativos e a pasta-ponte 006 (001–029) em tabela, a estrutura que cada pasta segue e como essa estrutura é validada. Cada projeto é um método de automação com agente de IA documentado para outra pessoa reproduzir adaptado à realidade dela: baixe o `SKILL.md` do projeto, anexe ao seu agente e cole o `PROMPT.md` ao lado trocando os placeholders `<...>` pelos seus dados.
 
-Duas categorias de leitura (pastas sem mover, links preservados): **Automações** — projetos de fato, que operam algo no mundo real: 001, 002, 003, 004, 005, 009, 010, 013, 015, 016, 018, 019. **Ferramentas de produtividade e análise** — método e skill reutilizável que sustenta as automações: 007, 008, 011, 012, 014, 017, 020, 021, 022, 023, 024, 025. Ponte: 006 (pasta-ponte para o 008). A categoria vive nesta camada de leitura, igual à do README principal, do ÍNDICE, do CATÁLOGO e do DASHBOARD; nenhuma pasta se move por categoria.
+Duas categorias de leitura (pastas sem mover, links preservados): **Automações** — projetos de fato, que operam algo no mundo real: 001, 002, 003, 004, 005, 009, 010, 013, 015, 016, 018, 019, 029. **Ferramentas de produtividade e análise** — método e skill reutilizável que sustenta as automações: 007, 008, 011, 012, 014, 017, 020, 021, 022, 023, 024, 025, 026, 027, 028. Ponte: 006 (pasta-ponte para o 008). A categoria vive nesta camada de leitura, igual à do README principal, do ÍNDICE, do CATÁLOGO e do DASHBOARD; nenhuma pasta se move por categoria.
 
 ## Estrutura de cada projeto
 
 Cada projeto fica em `PROJETOS/NNN-nome/`, com 11 arquivos: `SKILL.md` autossuficiente (entrevista de adaptação, passo a passo, portões, exemplo preenchido fictício, limites e privacidade), `README.md` (apresentação com exemplo de uso e resultado), `WORKFLOW.md` (fluxo com entrada e saída por etapa), `PROMPT.md` (mensagem pronta com placeholders), `CONFIG.example.yaml` (configuração comentada só com placeholders e padrões seguros), `TEMPLATES/registro.md` (modelo de registro com exemplo), `CHECKLISTS/pronto-quando.md` (critério verificável item a item), `ANALISE/METODOLOGIA.md` (o que medir, com denominador e contas que precisam fechar), `TESTES.md` (roteiro executável, distinto de resultado medido), `LIMITACOES.md` (o que o método não promete, com caso concreto) e `PRIVACIDADE.md` (o que nunca entra em arquivo público).
 
-Extras existem onde o projeto pede, declarados no README dele: a biblioteca 008 tem `CATALOGO.md` e 17 entradas individuais em `SKILLS/` (4 integrais + 13 pontes); a pasta 006 é ponte com só `README.md`, exceção declarada no validador; o projeto 011 tem estudo de caso, medição e estimativa próprios; o 017 agrega 8 skills individuais em `skills/`; o 019 traz `TEMPLATES/vigia-modelo.sh` e o 020 traz `TEMPLATES/coleta-modelo.py`, scripts modelo comentados; os projetos 001 e 002 trazem `scripts/` com código executável sanitizado, testes, configuração de exemplo e `dados-exemplo/` fictício, e o 001 traz ainda `TEMPLATES/preparacao-entrevista.md`, a `SKILL-INTEGRADA-ATS.md`, documento único da skill completa de vagas automáticas começando pelo currículo ATS, e o `PROMPT-INTEGRADO-ATS.md`, prompt pronto para aplicar essa skill do início ao fim. A contagem conferida na árvore em 2026-12-23 é de 315 arquivos dentro das pastas numeradas (316 sob PROJETOS/ incluindo a vitrine) dentro das 25 pastas (24 projetos ativos + 1 pasta-ponte), incluindo 49 `SKILL.md` (24 de projeto ativo + 17 entradas da biblioteca + 8 agregadas do 017).
+Extras existem onde o projeto pede, declarados no README dele: a biblioteca 008 tem `CATALOGO.md` e 17 entradas individuais em `SKILLS/` (4 integrais + 13 pontes); a pasta 006 é ponte com só `README.md`, exceção declarada no validador; o projeto 011 tem estudo de caso, medição e estimativa próprios; o 017 agrega 8 skills individuais em `skills/`; o 019 traz `TEMPLATES/vigia-modelo.sh`, o 020 traz `TEMPLATES/coleta-modelo.py` e o 028 traz `TEMPLATES/outbox-modelo.py`, scripts modelo comentados; os projetos 001 e 002 trazem `scripts/` com código executável sanitizado, testes, configuração de exemplo e `dados-exemplo/` fictício, e o 001 traz ainda `TEMPLATES/preparacao-entrevista.md`, a `SKILL-INTEGRADA-ATS.md`, documento único da skill completa de vagas automáticas começando pelo currículo ATS, o `PROMPT-INTEGRADO-ATS.md`, prompt pronto para aplicar essa skill do início ao fim, e `ANALISE/ESPERADO.md` e `ANALISE/DASHBOARD-AGREGADO.md` da base vigente. A contagem conferida na árvore em 2027-01-01 é de 362 arquivos dentro das pastas numeradas (363 sob PROJETOS/ incluindo a vitrine) dentro das 29 pastas (28 projetos ativos + 1 pasta-ponte), incluindo 53 `SKILL.md` (28 de projeto ativo + 17 entradas da biblioteca + 8 agregadas do 017).
 
 Exemplo de uso preenchido (fictício): uma pessoa que perde prazo de edital escolhe o projeto 003, lê o README, baixa a skill e cola o prompt com os dados dela — estado, nível, formação real e orçamento de taxa. O agente faz a entrevista antes de monitorar qualquer coisa, confirma cada concurso no edital oficial e monta o plano de estudos; inscrição e pagamento de taxa continuam decisão dela, nunca da automação.
 
@@ -43,6 +43,10 @@ Limite desta vitrine: a tabela resume status registrado, não operação ao vivo
 | 023 | [Superfície nova entra sozinha e auditoria letra por letra](023-superficie-nova-e-auditoria/README.md) | Publicado em 18/12/2026 |
 | 024 | [Auditoria de qualidade de repositório por lotes — padrão perfeito](024-auditoria-padrao-perfeito/README.md) | Publicado em 18/12/2026 |
 | 025 | [Estilo do dono: skill genérica sanitizada](025-estilo-do-dono/README.md) | Publicado em 18/12/2026 |
+| 026 | [Auditor antes do pronto — quem faz não declara pronto sozinho](026-auditor-antes-do-pronto/README.md) | Publicado em 01/01/2027 |
+| 027 | [Contexto em pastas — memória portátil do agente, com registro antes da entrega](027-contexto-em-pastas/README.md) | Publicado em 01/01/2027 |
+| 028 | [Outbox antes do efeito externo — registrar a intenção para nunca duplicar nem perder](028-outbox-antes-do-efeito/README.md) | Publicado em 01/01/2027 |
+| 029 | [Radar de oportunidades com validação — coletar o quantificável e testar antes de dispersar](029-radar-de-oportunidades/README.md) | Publicado em 01/01/2027 |
 
 Na tabela, "Implementada" descreve o método em uso por quem opera e "Publicado em" registra a data em que o projeto entrou no repositório — o mesmo termo, com a mesma data, nas quatro vitrines (README principal, CATÁLOGO, DASHBOARD e esta). Nenhum dos dois promete o mesmo resultado para quem reproduzir, porque conta, conector e critério são de cada um.
 
@@ -64,7 +68,7 @@ Links internos conferidos: 83
 OK: estrutura de PROJETOS válida, sem padrões proibidos.
 ```
 
-Contagem atual conferida na árvore em 2026-12-23: 24 projetos ativos + 1 pasta-ponte, 315 arquivos dentro das pastas de projeto e 49 `SKILL.md` sob `PROJETOS/`. O número de links internos conferidos só existe como saída do validador executado; sem execução registrada com data, ele não é afirmado aqui.
+Contagem atual conferida na árvore em 2027-01-01: 28 projetos ativos + 1 pasta-ponte, 362 arquivos dentro das pastas numeradas de projeto (363 sob `PROJETOS/` incluindo esta vitrine) e 53 `SKILL.md` sob `PROJETOS/`. O número de links internos conferidos só existe como saída do validador executado; sem execução registrada com data, ele não é afirmado aqui.
 
 A CI roda o mesmo validador: o workflow `.github/workflows/validate.yml` inclui `PROJETOS/**` e `scripts/validar_projetos.py` nos `paths` de `push` e `pull_request` e o passo final:
 
@@ -78,7 +82,7 @@ Histórico honesto da ampliação: a tentativa de aplicá-la pela integração d
 
 ## Como conferir esta vitrine
 
-1. Conte as pastas `PROJETOS/NNN-*/`: precisam ser 25, de 001 a 025, sem buraco de numeração.
+1. Conte as pastas `PROJETOS/NNN-*/`: precisam ser 29, de 001 a 029, sem buraco de numeração.
 2. Abra um projeto qualquer e confira os 11 arquivos da estrutura; extra sem declaração no README do projeto é defeito.
 3. Rode o validador localmente com o comando acima e compare a saída com a contagem da árvore; divergência vira correção na vitrine ou na estrutura, nunca ajuste silencioso do número.
 4. Status que não bate com o README do projeto se corrige na tabela, com a data da conferência registrada no [DASHBOARD.md](../DASHBOARD.md).

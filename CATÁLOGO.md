@@ -1,12 +1,12 @@
 # Catálogo — Projetos Muse
 
-Este catálogo existe para escolher: 24 projetos ativos em `PROJETOS/` (001–025, com o 006 como pasta-ponte para o 008), mais as 17 entradas da biblioteca 008 (4 integrais + 13 pontes), cada um com categoria, dificuldade e status registrado. Quem já sabe o que quer usa o [ÍNDICE.md](ÍNDICE.md) para o caminho exato; quem ainda está decidindo compara aqui.
+Este catálogo existe para escolher: 28 projetos ativos em `PROJETOS/` (001–029, com o 006 como pasta-ponte para o 008), mais as 17 entradas da biblioteca 008 (4 integrais + 13 pontes), cada um com categoria, dificuldade e status registrado. Quem já sabe o que quer usa o [ÍNDICE.md](ÍNDICE.md) para o caminho exato; quem ainda está decidindo compara aqui.
 
-Duas categorias de leitura (pastas sem mover, links preservados): **Automações** — projetos de fato: 001, 002, 003, 004, 005, 009, 010, 013, 015, 016, 018, 019. **Ferramentas de produtividade e análise** — método reutilizável: 007, 008, 011, 012, 014, 017, 020, 021, 022, 023, 024, 025. Ponte: 006.
+Duas categorias de leitura (pastas sem mover, links preservados): **Automações** — projetos de fato: 001, 002, 003, 004, 005, 009, 010, 013, 015, 016, 018, 019, 029. **Ferramentas de produtividade e análise** — método reutilizável: 007, 008, 011, 012, 014, 017, 020, 021, 022, 023, 024, 025, 026, 027, 028. Ponte: 006.
 
 ## Como escolher
 
-1. Comece pelo problema, não pela ferramenta: triagem e monitoramento (001–004), conteúdo e vídeo (005, 014, 025), organização e memória (009, 013, 015; o inventário do antigo 006 mora no 008), governança e método do agente (007, 011, 012, 018, 019, 020, 021, 022, 023, 024), carreira e estudo (003, 010, 016) e bibliotecas de skills (008, 017).
+1. Comece pelo problema, não pela ferramenta: triagem e monitoramento (001–004), conteúdo e vídeo (005, 014, 025), organização e memória (009, 013, 015; o inventário do antigo 006 mora no 008), governança e método do agente (007, 011, 012, 018, 019, 020, 021, 022, 023, 024, 026, 027, 028), radar de oportunidades (029), carreira e estudo (003, 010, 016) e bibliotecas de skills (008, 017).
 2. Olhe a dificuldade como custo de adoção, não como nota de qualidade: "alta" costuma significar ação externa em seu nome, prazo oficial, produção com aprovação ou regra que vale para todas as outras tarefas. A dificuldade de cada linha vem do README do próprio projeto.
 3. Abra o README do projeto escolhido e confira o exemplo preenchido e os limites antes de baixar a skill: é lá que está o que o método não promete.
 4. Baixe o `SKILL.md`, anexe ao seu agente e cole o `PROMPT.md` ao lado trocando os placeholders `<...>` pelos seus dados. A entrevista de adaptação da skill vem antes de qualquer execução.
@@ -44,6 +44,10 @@ Limites do catálogo: status é o estado registrado nas vitrines, com data onde 
 | 023 | Superfície nova entra sozinha e auditoria letra por letra | Governança / método | Alta | Publicado em 18/12/2026 | [PROJETOS/023-superficie-nova-e-auditoria/](PROJETOS/023-superficie-nova-e-auditoria/README.md) |
 | 024 | Auditoria de qualidade de repositório por lotes — padrão perfeito | Governança / método | Alta | Publicado em 18/12/2026 | [PROJETOS/024-auditoria-padrao-perfeito/](PROJETOS/024-auditoria-padrao-perfeito/README.md) |
 | 025 | Estilo do dono: skill genérica sanitizada | Conteúdo / método | Alta | Publicado em 18/12/2026 | [PROJETOS/025-estilo-do-dono/](PROJETOS/025-estilo-do-dono/README.md) |
+| 026 | Auditor antes do pronto — quem faz não declara pronto sozinho | Governança / método | Média-alta | Publicado em 01/01/2027 | [PROJETOS/026-auditor-antes-do-pronto/](PROJETOS/026-auditor-antes-do-pronto/README.md) |
+| 027 | Contexto em pastas — memória portátil do agente, com registro antes da entrega | Governança / método | Média-alta | Publicado em 01/01/2027 | [PROJETOS/027-contexto-em-pastas/](PROJETOS/027-contexto-em-pastas/README.md) |
+| 028 | Outbox antes do efeito externo — registrar a intenção para nunca duplicar nem perder | Governança / método | Alta | Publicado em 01/01/2027 | [PROJETOS/028-outbox-antes-do-efeito/](PROJETOS/028-outbox-antes-do-efeito/README.md) |
+| 029 | Radar de oportunidades com validação — coletar o quantificável e testar antes de dispersar | Automação agêntica | Média | Publicado em 01/01/2027 | [PROJETOS/029-radar-de-oportunidades/](PROJETOS/029-radar-de-oportunidades/README.md) |
 
 ## Skills baixáveis (projeto 008)
 As 17 entradas da biblioteca (4 integrais + 13 pontes para a fonte única) (catálogo detalhado em [PROJETOS/008-biblioteca-de-skills/CATALOGO.md](PROJETOS/008-biblioteca-de-skills/CATALOGO.md)):
