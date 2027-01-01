@@ -1,0 +1,40 @@
+# Configuração de exemplo — Outbox antes do efeito externo — registrar a intenção para nunca duplicar nem perder
+# Copie para um arquivo seu, fora de repositório público, e troque cada
+# placeholder <...> pelos seus valores. Placeholder sem resposta conhecida
+# fica vazio e vira pergunta ao dono, nunca invenção. Credencial, senha e
+# token nunca entram neste arquivo: só pelo cofre do ambiente.
+
+projeto: "outbox-antes-do-efeito"
+objetivo: "<OBJETIVO EM UMA FRASE>"
+dono: "<NOME OU APELIDO DE QUEM DECIDE>"
+canal_de_aviso: "<ONDE AVISAR E O QUE É IMEDIATO>"
+criterio_de_pronto: "<COMO CONFIRMAR, COM NÚMERO E FONTE>"
+
+# Exceções permanentes: o método nunca executa isto por conta própria.
+excecoes_permanentes:
+  gastar_qualquer_valor: decisao_do_dono
+  comercial_ou_sensivel: decisao_do_dono
+  publicar_em_nome_do_dono: aprovacao_do_texto_exato
+  apagar_dados: decisao_do_dono
+
+# Um recurso por vez: frentes que disputam o mesmo arquivo, conta ou
+# superfície esperam a primeira fechar, com a ordem visível no registro.
+execucao:
+  um_recurso_por_vez: true
+  registro_no_mesmo_ciclo: true
+  leitura_de_volta_na_fonte: true
+  numero_so_da_fonte_conferida: true
+
+# Ajustes específicos deste método (preencha na entrevista de adaptação).
+metodo:
+  # intenção registrada antes do efeito: defina aqui o parâmetro combinado com o dono.
+  parametro_principal: "<VALOR COMBINADO NA ENTREVISTA>"
+  cadencia_ou_gatilho: "<QUANDO RODA OU O QUE DISPARA>"
+  limiar_de_alerta: "<ACIMA DE QUÊ AVISA NA HORA; ABAIXO, JUNTA NO RESUMO>"
+  periodo_de_validacao: "<PERÍODO COMBINADO ANTES DE DECLARAR O MÉTODO PRONTO>"
+
+# O que nunca entra em arquivo público ou compartilhável.
+privacidade:
+  exemplo_sempre_ficticio_e_declarado: true
+  documento_so_mascarado_com_x: true
+  credencial_nunca_em_arquivo: true
