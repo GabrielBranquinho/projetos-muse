@@ -237,3 +237,16 @@ O pedido está bem executado quando a ficha e os portões foram confirmados com 
 ## Privacidade
 
 Sua ficha, currículos, pretensão e credenciais ficam no seu ambiente; o prompt público só carrega o método e exemplos fictícios. Nunca cole senha, documento ou endereço completo no pedido — login de portal é pelo cofre ou digitado por você. Detalhe em [`PRIVACIDADE.md`](PRIVACIDADE.md).
+
+## Delta de 01/01/2027 para colar junto do pedido
+
+```text
+Na rodada, passe pelos sete portais configurados um por vez, fechando e
+relendo o registro de cada um, e depois pelas páginas oficiais de
+carreira configuradas. Critério binário manda; nota só prioriza entre as
+que passaram. Feche cada triagem com a lista FALTA VOCÊ FAZER separada
+do que está bloqueado aguardando a empresa, avise avanço de processo
+curto e na hora, use o banco de respostas sem reperguntar o que já
+respondi e propague atualização de perfil a todos os portais
+configurados, respeitando o perfil que eu declarar intocável.
+```

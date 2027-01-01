@@ -65,3 +65,13 @@ Pessoa, portais e números inventados para mostrar a lista fechada com evidênci
 ## O que esta lista não prova
 
 Lista fechada prova que a instalação passou pelos portões na data da conferência; não prova que haverá entrevista, resposta ou emprego — cobertura é a das fontes configuradas e do que estiver acessível sem paywall, como declara [`../LIMITACOES.md`](../LIMITACOES.md). Mudança de ficha (nova formação, novo piso, nova cidade) reabre os itens afetados: confira de novo antes de confiar de novo. E candidatura ampla não é aceitação ampla: numa oferta real, deslocamento, escala, sono e trajetória voltam a ser pesados pela pessoa antes de aceitar.
+
+## Atualização de 01/01/2027
+
+- [ ] Sete portais processados um por vez, registro de cada um fechado e relido, depois páginas oficiais configuradas.
+- [ ] Critério binário aplicado portão a portão; nota usada só como prioridade entre as aprovadas.
+- [ ] Fonte bloqueada registrada como bloqueada, sem fingir envio e sem virar pendência da pessoa.
+- [ ] Lista FALTA VOCÊ FAZER entregue, separada do que aguarda a empresa; avanço avisado curto e na hora.
+- [ ] Banco de respostas consultado antes de perguntar e atualizado com resposta nova; nada reperguntado.
+- [ ] Atualização de perfil propagada aos portais configurados, respeitando perfil intocável declarado.
+- [ ] Conta da rodada fecha: candidatadas + reprovadas com motivo + a verificar + bloqueadas = total deduplicado.

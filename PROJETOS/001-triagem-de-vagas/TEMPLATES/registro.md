@@ -61,3 +61,7 @@ Valores ilustrativos, para mostrar o nível de detalhe esperado — não são da
 - **Dado pessoal não entra.** O registro guarda a vaga e a decisão, não documento, telefone, endereço completo nem credencial. Campo de formulário com dado sensível é digitado pelo dono, fora deste arquivo.
 - **Falha também registra.** Portal bloqueado, vaga segurada por pergunta sem resposta e candidatura que não concluiu entram com o motivo exato. É esse dado que mostra onde a triagem está travando.
 - **Consolidação diária a partir das linhas**: totais reconciliados, aguardando retorno, respostas e entrevistas. Divergência entre fontes — portal, alerta e e-mail de recrutador — é registrada como divergência, nunca maquiada escolhendo o valor mais conveniente.
+
+## Campos da atualização de 01/01/2027
+
+Cada rodada registra, além dos campos acima: fontes processadas na ordem (sete portais e páginas oficiais), fonte bloqueada com motivo e conduta, total deduplicado com a conta das decisões fechando, avisos de avanço enviados, lista FALTA VOCÊ FAZER separada de bloqueio aguardando empresa, perguntas novas que entraram no banco de respostas e propagações de perfil feitas portal a portal. Etapa concluída sai de todos os canais de cobrança no mesmo ciclo, com a saída registrada.

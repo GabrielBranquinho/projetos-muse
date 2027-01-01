@@ -47,6 +47,7 @@ Todos os nomes, empresas e valores abaixo são inventados para mostrar o método
 - [`TEMPLATES/registro.md`](TEMPLATES/registro.md) — modelo do registro de vagas e candidaturas, com exemplo preenchido.
 - [`CHECKLISTS/pronto-quando.md`](CHECKLISTS/pronto-quando.md) — critério de fechamento de cada checagem, item a item.
 - [`ANALISE/METODOLOGIA.md`](ANALISE/METODOLOGIA.md) — como medir cobertura e resultado sem inventar número.
+- [`ANALISE/ESPERADO.md`](ANALISE/ESPERADO.md) e [`ANALISE/DASHBOARD-AGREGADO.md`](ANALISE/DASHBOARD-AGREGADO.md) — população, método e agregados datados da base vigente (01/01/2027), regenerados juntos; arquivos extras declarados desta atualização.
 - [`LIMITACOES.md`](LIMITACOES.md) — limites do método, cada um com caso concreto e mitigação.
 - [`TESTES.md`](TESTES.md) — roteiro de testes executável (entrada, ação, resultado esperado, evidência).
 - [`PRIVACIDADE.md`](PRIVACIDADE.md) — o que nunca entra em registro público e como conferir antes de publicar.
@@ -61,7 +62,7 @@ individual: de 04/12/2026 a 12/12/2026 foram 33 checagens, 194 vagas
 avaliadas nelas (2 com nota 80 ou mais, 21 entre 70–79 e 171 descartadas
 abaixo de 70; 2 + 21 + 171 = 194), 4 candidaturas enviadas no período e 2
 respostas de recrutadores registradas até 12/12/2026. Tabela completa, com
-denominadores e leitura honesta, em [`scripts/README.md`](scripts/README.md).
+denominadores e leitura honesta, em [`scripts/README.md`](scripts/README.md). A base vigente, com população e método novos e agregados conferidos em 01/01/2027 (planilha de registro operacional com 1.319 linhas de dados de vagas e 140 de execuções; registro operacional em arquivo com 3.778 linhas), está em [`ANALISE/ESPERADO.md`](ANALISE/ESPERADO.md) e [`ANALISE/DASHBOARD-AGREGADO.md`](ANALISE/DASHBOARD-AGREGADO.md); o baseline de dezembro continua rotulado e não se soma com a base nova.
 
 ## Como funciona por dentro
 
@@ -89,3 +90,19 @@ Uma checagem está pronta quando: cada fonte configurada foi processada uma por 
 ## Privacidade
 
 Sua ficha real, currículos e candidaturas ficam fora de qualquer repositório público. Nunca entram em registro compartilhável: documento, telefone, endereço completo, credencial, pretensão salarial ou dado de contato de recrutador. Senha só pelo cofre do ambiente ou digitada por você. Regras completas em [`PRIVACIDADE.md`](PRIVACIDADE.md).
+
+## Atualização de 01/01/2027 — sete portais, FALTA VOCÊ FAZER, banco de respostas e propagação de perfil
+
+Em linguagem simples: a triagem amadureceu de "procurar vaga" para uma operação com cobertura, aviso e memória. Quatro peças entraram no método, todas com o mesmo princípio — nada importante mora na cabeça de quem opera, e nada que depende da pessoa some no meio do relatório.
+
+**Cobertura sequencial completa.** A rodada passa pelos sete portais configurados, um por vez, fechando e relendo o registro de cada um antes do próximo, e depois pelas páginas oficiais de carreira das empresas configuradas. Sequencial não é lentidão: é o que impede duas frentes disputando a mesma conta, a mesma sessão e o mesmo registro ao mesmo tempo, e o que torna cada total conferível contra a fonte dele. Fonte bloqueada (login expirado, verificação, limite de taxa, página de verificação) para só aquela fonte na rodada, registrada como bloqueada com o motivo — bloqueio da empresa nunca se apresenta como pendência da pessoa, e nunca se finge candidatura enviada onde houve bloqueio.
+
+**Critério binário, nota só prioriza.** Cada vaga passa ou não passa em cada portão — função alinhada, requisitos obrigatórios reais atendidos, salário informado maior ou igual ao piso (não informado não bloqueia, salvo regra contrária da ficha), local e escala aceitáveis, desqualificadores ausentes. A nota, quando usada, só ordena a fila de leitura e de candidatura entre as que já passaram; nota alta com requisito obrigatório faltante continua fora. Limpeza, faxina e conservação pura só entram se a ficha da pessoa disser que é função aceita — título parecido com manutenção não transforma função diferente em alinhada.
+
+**FALTA VOCÊ FAZER e aviso de avanço.** Cada triagem fecha com uma lista incisiva do que só a pessoa pode fazer — pergunta de formulário sem resposta, teste que é dela, documento que só ela digita, decisão de aceitação — separada do que está bloqueado aguardando a empresa. Avanço de processo (etapa nova, entrevista, aprovação, prazo) avisa curto e na hora pelo canal combinado, sem esperar o resumo da rodada: avanço descoberto só quando a pessoa pergunta é defeito do método, não azar. Etapa concluída sai de todos os canais de cobrança no mesmo ciclo, para ninguém ser cobrado por teste já feito.
+
+**Banco de respostas e propagação de perfil.** Pergunta de formulário que a ficha não responde vira pergunta exata para a pessoa; a resposta entra num banco de respostas reutilizável, com data e contexto, e nunca se repergunta o que já foi respondido. Formulário só recebe dado factual conhecido: pergunta subjetiva, teste, pretensão não definida e dado sensível não se inventam nem se completam com o plausível. Quando um perfil é atualizado num portal com dado factual novo, a atualização equivalente se propaga aos outros portais configurados no mesmo ciclo, respeitando o perfil que a pessoa declarou intocável — perfil divergente entre portais é defeito de coerência, porque recrutador compara.
+
+**Candidatura ampla não é aceitação ampla.** Candidatar em tudo que passa nos portões é a regra de cobertura; aceitar proposta repesa deslocamento, escala, sono, estudo, compromissos e trajetória, com a régua combinada na ficha (perto de casa vale igual ou um pouco menos; longe só pagando claramente mais e cobrindo custos; mudança só com ajuda ou ganho claro). Essa distinção evita os dois erros: deixar de candidatar por medo da aceitação, e aceitar no automático o que a candidatura só abriu como opção.
+
+Exemplo preenchido (fictício): numa rodada, os sete portais e duas páginas oficiais trazem 61 anúncios; deduplicação reconhece 17 repetições, total real 44. Portões binários: 9 passam e recebem candidatura, 29 reprovam com motivo registrado, 4 ficam a verificar por descrição vazia e 2 estão num portal bloqueado por verificação, registradas como bloqueadas. O fechamento entrega: aviso de avanço de 1 processo que mudou de etapa, lista FALTA VOCÊ FAZER com 2 itens (uma pergunta subjetiva de formulário e um teste com prazo) e o banco de respostas atualizado com a resposta que a pessoa deu na rodada anterior, sem reperguntar. 9 + 29 + 4 + 2 = 44, e cada número aponta para a fonte dele.

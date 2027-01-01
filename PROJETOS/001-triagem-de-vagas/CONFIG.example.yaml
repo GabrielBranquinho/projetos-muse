@@ -123,3 +123,20 @@ canal_de_aviso: "<canal onde o resumo chega>"
 # Valores aceitos: horário "HH:MM", ex. fictício "20:00". Padrão seguro: placeholder até o dono escolher.
 # Se errar: resumo em horário em que o dono dorme vira ruído e ele para de ler também o aviso importante.
 consolidacao_diaria: "<ex.: 20:00>"
+
+# Atualização de 01/01/2027: cobertura, aviso e memória da operação.
+cobertura:
+  portais_sequenciais: 7          # um por vez, registro fechado e relido
+  depois_paginas_oficiais: true   # páginas de carreira configuradas
+  fonte_bloqueada: registrar_e_seguir  # nunca fingir envio
+criterio:
+  binario_manda: true
+  nota_so_prioriza: true
+aviso:
+  avanco_imediato_curto: true
+  falta_voce_fazer_a_cada_triagem: true
+  separar_bloqueio_da_empresa: true
+memoria:
+  banco_de_respostas: true        # resposta dada nunca se repergunta
+  propagar_perfil_entre_portais: true
+  perfil_intocavel: "<PORTAL QUE NUNCA ALTERAR SEM PERMISSÃO EXPRESSA>"

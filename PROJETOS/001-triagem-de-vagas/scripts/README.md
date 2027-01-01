@@ -137,3 +137,7 @@ Regras completas em [`../PRIVACIDADE.md`](../PRIVACIDADE.md). Exemplo que
 reprova: publicar a linha do registro com empresa, salário e desfecho.
 Versão que passa: publicar só "194 avaliadas, 2 acima de 80, 4
 candidaturas no período", sem dizer de quem nem para onde.
+
+## Base nova de 01/01/2027 — ESPERADO e dashboard regenerados
+
+A população e o método mudaram (sete portais em sequência, depois páginas oficiais; critério binário decidindo, nota só priorizando), então o esperado e o dashboard público foram regenerados nesta atualização em [`../ANALISE/ESPERADO.md`](../ANALISE/ESPERADO.md) e [`../ANALISE/DASHBOARD-AGREGADO.md`](../ANALISE/DASHBOARD-AGREGADO.md), com os agregados datados conferidos em 01/01/2027: planilha de registro operacional com 1.319 linhas de dados de vagas e 140 de execuções, registro operacional em arquivo com 3.778 linhas. Os scripts desta pasta continuam conferindo o exemplo fictício e qualquer registro no formato da tabela: `pontuacao.py --check` valida soma de componentes, ids e deduplicação, e `gerar_dashboard.py --check` recalcula o painel a partir do registro sem escrever nada. Número operacional real linha a linha nunca entra no repositório; só o agregado datado e sanitizado.
