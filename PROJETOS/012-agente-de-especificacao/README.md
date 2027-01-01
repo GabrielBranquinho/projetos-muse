@@ -75,3 +75,13 @@ Uma tarefa está pronta quando: a ficha foi preenchida antes da execução, com 
 ## Privacidade
 
 Ficha registra tarefa, critério e estado — não credencial, não dado pessoal desnecessário. Regras completas em [`PRIVACIDADE.md`](PRIVACIDADE.md).
+
+## Atualização de 01/01/2027 — portão de objetivo antes de delegar ou escrever fora
+
+Em linguagem simples: antes de delegar tarefa ou fazer qualquer escrita externa, o agente passa por um portão de objetivo — uma conferência curta e obrigatória de que ele sabe o que está tentando alcançar, para quem, com que critério de pronto e dentro de que limites. Tarefa que não passa no portão não é executada no escuro: volta para especificação, com a pergunta exata que falta responder.
+
+**O que o portão confere.** Objetivo em uma frase, com o resultado observável; dono da decisão e exceções permanentes (gasto, comercial, sensível, publicar em nome de alguém, apagar); critério de pronto verificável, com denominador quando houver contagem; recurso disputado e ordem quando duas frentes mexem no mesmo arquivo, conta ou superfície; fonte onde conferir o resultado depois; e o que explicitamente não entra no escopo. Objetivo vago ("melhora isso", "organiza aí") não passa: vira especificação com opções e recomendação, e só executa depois da decisão ou dentro da autonomia declarada para ideia reversível.
+
+**Onde o portão fica na linha.** Ele é o ponto entre entender e fazer: especificação aprovada ou autonomia declarada liberam a execução; execução sem portão é o padrão que produz trabalho bem-feito na direção errada. Estrutura permanente pede fato externo que a sustente; ideia reversível aplica na hora e mede. O portão também protege o dono de aprovação no escuro: texto final exato, custo e efeito externo aparecem antes do cartão de aprovação, nunca depois.
+
+Exemplo preenchido (fictício): pedido fictício "divulga a loja" não passa no portão. Especificado, vira: objetivo "publicar o cardápio novo no perfil da loja", critério "post no ar com preços conferidos contra a tabela, leitura de volta feita", limite "sem gastar com anúncio e sem responder cliente", fora de escopo "mudar preço". Com isso, delegar e executar deixam de ser chute.

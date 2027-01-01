@@ -85,3 +85,9 @@ Exemplo fictício:
 ## Registro de execuções reais
 
 - 2026-12-15: pasta criada na migração para `projetos-muse`; verificação independente por leitura de volta no GitHub registrada no relatório da migração. Isto registra a criação da pasta, não a aprovação de nenhum teste de aceitação acima.
+
+## Cenários da atualização de 01/01/2027
+
+1. **Começo morto.** Entrada: vídeo com tela parada nos primeiros 3 segundos. Esperado: reprovação no gancho, mesmo com roteiro correto depois.
+2. **Efeito abafando a voz.** Entrada: som do gancho cobrindo a primeira frase. Esperado: reprovação até voz e efeito coexistirem com legenda legível.
+3. **Frase que não vende a próxima.** Entrada: roteiro com frase de enchimento no meio. Esperado: corte ou reescrita pela regra linha vende linha, registrada no pacote.

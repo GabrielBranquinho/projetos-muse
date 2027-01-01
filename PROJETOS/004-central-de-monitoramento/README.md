@@ -68,3 +68,7 @@ Uma atualização está pronta quando: todos os itens do inventário aparecem co
 ## Privacidade
 
 Painel público nunca mostra dado pessoal, credencial, documento ou valor privado — e a decisão de visibilidade é tomada na entrevista, antes da primeira geração, não depois do vazamento. Regras completas em [`PRIVACIDADE.md`](PRIVACIDADE.md).
+
+## Ponte de 01/01/2027 — backup de espaços mora no projeto 027
+
+Painel e espaço alterados e entregues ganham backup datado no mesmo ciclo, com teste de abertura e limites declarados. A regra completa — quando gerar, o que entra, checkpoint em ciclo de melhoria e o que o backup não sincroniza — mora no projeto [027-contexto-em-pastas](../027-contexto-em-pastas/README.md), que é a fonte única do método de contexto e memória portátil; esta ponte existe para quem chega pela central não reinventar o backup nem declarar guardado o que só existe local.

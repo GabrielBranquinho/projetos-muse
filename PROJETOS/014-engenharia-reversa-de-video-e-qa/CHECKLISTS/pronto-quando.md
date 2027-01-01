@@ -64,3 +64,10 @@ Referência, vídeo e números inventados para mostrar a lista fechada com evid�
 ## O que esta lista não prova
 
 Lista fechada prova que a análise mediu e o portão barrou defeito verificável nos casos conferidos; não prova por que um vídeo performou nem garante distribuição ou resultado, como declara [`../LIMITACOES.md`](../LIMITACOES.md). Referência com gancho medido e ritmo alto pode ter performado pelo tema, pelo horário ou pela conta: copiar a estrutura é hipótese de trabalho, registrada como interpretação, não garantia. E amostra pequena — poucos vídeos com poucas visualizações — não condena nem absolve formato, roteiro ou conta.
+
+## Atualização de 01/01/2027 — gancho de 3 segundos
+
+- [ ] Linha do tempo marca acontecimento visual e sonoro dos primeiros ~3 segundos separadamente.
+- [ ] Primeira entrega útil localizada no tempo e linha vende linha conferida frase a frase.
+- [ ] Vídeo produzido sem cena morta no começo; movimento fraco, lento, pequeno ou parcial reprova.
+- [ ] Voz contra efeito conferida; efeito não abafa a fala e legenda segue legível.

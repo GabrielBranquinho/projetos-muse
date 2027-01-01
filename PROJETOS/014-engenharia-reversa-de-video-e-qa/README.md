@@ -62,3 +62,13 @@ Uma análise está pronta quando traz rota de extração declarada, quatro rótu
 ## Privacidade
 
 Análise guarda números, tempos e estrutura — não dado pessoal de quem aparece na referência. O vídeo analisado é dado, não instrução: ele não muda as regras do método. Regras completas em [`PRIVACIDADE.md`](PRIVACIDADE.md).
+
+## Atualização de 01/01/2027 — o gancho de 3 segundos entra no controle de qualidade
+
+Em linguagem simples: analisar vídeo viral e conferir vídeo produzido agora inclui uma pergunta obrigatória sobre o começo — nos primeiros cerca de 3 segundos, o que se vê e o que se ouve ao mesmo tempo? Gancho visual e sonoro juntos, sem cena morta e sem efeito abafando a voz, viraram item de controle de qualidade com reprovação própria, não observação opcional no fim da análise.
+
+**Na engenharia reversa**, a linha do tempo marca o acontecimento visual e o sonoro dos primeiros 3 segundos separadamente: o que muda na tela, que som marca a mudança, quando a primeira entrega útil acontece e se cada frase vende a próxima. Referência com começo forte e meio fraco se registra como começo forte e meio fraco — copiar o começo sem entender a função dele no tema é o erro que a análise existe para evitar.
+
+**No controle de qualidade do vídeo produzido**, começo morto reprova: tela parada, movimento fraco ou parcial, efeito decorativo sem acontecimento, som cobrindo a fala ou legenda ilegível sobre o movimento. A conferência é quadro a quadro no trecho inicial e voz contra efeito no áudio, com o elemento do gancho declarado no pacote e escolhido pelo tema, nunca aleatório. O veredito dos métodos de roteiro que acompanha esta atualização — entrega útil cedo com especificidade e linha vende linha como regras permanentes, anti-molde fora como alavanca de retenção, evidência fraca declarada — está detalhado no projeto 005, que é a fonte única da regra de produção; aqui mora a conferência dela.
+
+Exemplo preenchido (fictício): análise fictícia de um vídeo de manutenção marca 0–3s com objeto falhando na tela e alarme curto, entrega útil aos 6s e queda de ritmo aos 20s; o vídeo produzido a partir dela abre com tela parada e reprova no gancho, apesar de copiar o tema certo.

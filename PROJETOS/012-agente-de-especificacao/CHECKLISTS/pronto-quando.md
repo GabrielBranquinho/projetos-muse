@@ -64,3 +64,11 @@ Loja, tarefas e números inventados para mostrar a lista fechada com evidência;
 ## O que esta lista não prova
 
 Lista fechada prova que o portão foi instalado e operou nos casos conferidos; não prova que ele reduz retrabalho no seu contexto — isso é a medição da janela, como declara [`../LIMITACOES.md`](../LIMITACOES.md). Também não prova que ficha boa conserte critério impossível: se o pronto quando exige dado que não existe ou acesso negado, o fechamento honesto continua sendo "não verificável" ou parada declarada. E o portão não decide prioridade entre tarefas; qual vem primeiro continua sendo decisão do dono, registrada no campo ordem.
+
+## Atualização de 01/01/2027 — portão de objetivo
+
+- [ ] Objetivo em uma frase com resultado observável, antes de delegar ou escrever fora.
+- [ ] Dono da decisão, exceções permanentes e fora de escopo nomeados.
+- [ ] Critério de pronto verificável, com denominador e fonte de conferência.
+- [ ] Recurso disputado identificado e ordem definida quando há frentes no mesmo recurso.
+- [ ] Objetivo vago virou especificação com pergunta exata, não execução no escuro.

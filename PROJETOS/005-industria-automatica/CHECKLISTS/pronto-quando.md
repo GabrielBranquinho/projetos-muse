@@ -65,3 +65,11 @@ Marca, contas, textos e números inventados para mostrar a lista fechada; não s
 ## O que esta lista não prova
 
 Lista fechada prova que a instalação produziu, conferiu, publicou certo nas três plataformas e mediu por plataforma na data da conferência; não promete seguidores, alcance ou receita em nenhuma delas, como declara [`../LIMITACOES.md`](../LIMITACOES.md). Meta grande é ambição a validar com conteúdo, não previsão — e amostra pequena não julga roteiro. Suspensão ou bloqueio de qualquer conta para tudo e só retoma pela rota oficial; mudança de plataforma, cadência, conta, rota ou regra de câmera reabre os itens afetados.
+
+## Atualização de 01/01/2027 — gancho e roteiro
+
+- [ ] Primeiros ~3 segundos com gancho visual e sonoro juntos, sem cena morta e sem efeito abafando a voz.
+- [ ] Elemento do gancho escolhido pelo tema e declarado no pacote, nunca aleatório.
+- [ ] Entrega útil cedo com especificidade e linha vende linha conferidos no roteiro final.
+- [ ] Anti-molde não usado como alavanca de retenção; troca de elemento só como higiene.
+- [ ] Controle de qualidade mediu o começo quadro a quadro e voz contra efeito.
