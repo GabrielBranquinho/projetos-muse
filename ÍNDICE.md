@@ -14,6 +14,8 @@ Exemplo de navegação preenchido (fictício): uma pessoa que organiza encomenda
 
 Limite deste arquivo: o índice prova existência e caminho, não estado vivo. Status, contagem e data moram nas vitrines próprias (README, catálogo, dashboard) e o resultado de cada execução mora no registro de quem opera. Link quebrado aqui é defeito: a conferência de links internos faz parte da validação da estrutura descrita em [PROJETOS/README.md](PROJETOS/README.md).
 
+Duas categorias de leitura (pastas sem mover, links preservados): **Automações** — projetos de fato: 001, 002, 003, 004, 005, 009, 010, 013, 015, 016, 018, 019. **Ferramentas de produtividade e análise** — método reutilizável: 007, 008, 011, 012, 014, 017, 020, 021, 022, 023, 024, 025. Ponte: 006.
+
 ## Arquivos e pastas
 
 - [README.md](README.md) — apresentação e lista de projetos.

@@ -2,6 +2,8 @@
 
 Este catálogo existe para escolher: 24 projetos ativos em `PROJETOS/` (001–025, com o 006 como pasta-ponte para o 008), mais as 17 entradas da biblioteca 008 (4 integrais + 13 pontes), cada um com categoria, dificuldade e status registrado. Quem já sabe o que quer usa o [ÍNDICE.md](ÍNDICE.md) para o caminho exato; quem ainda está decidindo compara aqui.
 
+Duas categorias de leitura (pastas sem mover, links preservados): **Automações** — projetos de fato: 001, 002, 003, 004, 005, 009, 010, 013, 015, 016, 018, 019. **Ferramentas de produtividade e análise** — método reutilizável: 007, 008, 011, 012, 014, 017, 020, 021, 022, 023, 024, 025. Ponte: 006.
+
 ## Como escolher
 
 1. Comece pelo problema, não pela ferramenta: triagem e monitoramento (001–004), conteúdo e vídeo (005, 014, 025), organização e memória (009, 013, 015; o inventário do antigo 006 mora no 008), governança e método do agente (007, 011, 012, 018, 019, 020, 021, 022, 023, 024), carreira e estudo (003, 010, 016) e bibliotecas de skills (008, 017).
