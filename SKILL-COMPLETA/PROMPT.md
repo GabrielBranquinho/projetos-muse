@@ -22,7 +22,7 @@ Este prompt acompanha a [SKILL.md](SKILL.md) desta pasta, o arquivo único com a
 ## Texto copiável (placeholders)
 
 ```text
-Anexei a skill "Skill completa — Todas as automações e projetos", com 27 entradas integrais e apêndice de 13 pontes. Leia o índice e a seção da entrada que eu indicar antes de agir, e siga as regras daquela seção durante toda a tarefa. Execute uma entrada por vez.
+Anexei a skill "Skill completa — Todas as automações e projetos", com 32 entradas integrais e apêndice de 13 pontes. Leia o índice e a seção da entrada que eu indicar antes de agir, e siga as regras daquela seção durante toda a tarefa. Execute uma entrada por vez.
 
 Entrada a executar primeiro: <entrada>
 Objetivo: <objetivo>
@@ -37,7 +37,7 @@ Comece me mostrando um plano curto do que vai fazer, depois execute passo a pass
 ## Exemplo preenchido (fictício)
 
 ```text
-Anexei a skill "Skill completa — Todas as automações e projetos", com 27 entradas integrais e apêndice de 13 pontes. Leia o índice e a seção da entrada que eu indicar antes de agir, e siga as regras daquela seção durante toda a tarefa. Execute uma entrada por vez.
+Anexei a skill "Skill completa — Todas as automações e projetos", com 32 entradas integrais e apêndice de 13 pontes. Leia o índice e a seção da entrada que eu indicar antes de agir, e siga as regras daquela seção durante toda a tarefa. Execute uma entrada por vez.
 
 Entrada a executar primeiro: projeto 013, Retenção de conhecimento.
 Objetivo: transformar os vídeos de técnica que salvo em cartões de revisão.
