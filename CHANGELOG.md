@@ -12,6 +12,12 @@ Dado pessoal e número de operação pessoal não entram aqui: empresa de candid
 
 A versão 0.4.0 está registrada nos documentos desde 2026-12-05, mas **não foi lançada**: não há tag `v0.4.0` nem release correspondente, e por decisão de 10/12/2026 nenhuma release será criada nesta fase. Os registros históricos abaixo foram mantidos.
 
+### Superanálise mensal — exemplos fictícios e contagem (2027-01-01)
+
+- Exemplos preenchidos da skill integrada de vagas/currículo ATS e da skill de currículo da biblioteca 008 generalizados para pessoa fictícia declarada, com valores genéricos e listas de bairros como placeholders: biografia real não entra em arquivo público, nem disfarçada de exemplo. A SKILL-COMPLETA recebeu a mesma generalização na entrada correspondente e a correção de aritmética do exemplo de uso (outras 27 entradas).
+- Contagem reconferida na árvore: 315 arquivos dentro das pastas numeradas; 316 sob `PROJETOS/` incluindo a vitrine `PROJETOS/README.md`. Vitrines que diziam "316 dentro das pastas" corrigidas para o denominador certo, sem apagar as entradas históricas.
+- Camada de categorias no README: Automações (projetos de fato) × Ferramentas de produtividade e análise, sem mover pastas (links já divulgados preservados).
+
 ### Projeto 001 — Prompt pronto da skill completa integrada (2026-12-23)
 
 - Publicado o prompt pronto para aplicar a skill completa integrada do início ao fim, sem pular etapa, em `PROJETOS/001-triagem-de-vagas/PROMPT-INTEGRADO-ATS.md`, junto da `SKILL-INTEGRADA-ATS.md` e no mesmo padrão de nome dela — o `PROMPT.md` da pasta continua sendo o pedido inicial da triagem sozinha. O texto é a ordem de execução: começa pelo currículo base e pela aprovação do pacote ATS antes de qualquer vaga, carrega o resumo obrigatório das regras quando o documento completo não vem anexado, decide por portões binários com régua de distância por script, nunca repergunta resposta já dada e fecha com os limites honestos e os placeholders de adaptação, sem dado pessoal.

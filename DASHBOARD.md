@@ -12,7 +12,7 @@ Painel de contagens do repositório: quantos projetos existem, quantas skills ba
 - Total de projetos em `PROJETOS/`: 25 (10 migrados + 7 + 2 + 6 = 25)
 - Skills baixáveis da biblioteca 008: 17 (4 integrais + 13 pontes)
 - Entradas da [SKILL-COMPLETA](SKILL-COMPLETA/SKILL.md): 28 integrais (24 projetos ativos + 4 skills integrais da biblioteca) + apêndice das 13 pontes para a fonte única, com a relação declarada no cabeçalho do arquivo
-- Arquivos dentro das pastas de projeto: 316, incluindo 49 `SKILL.md` (24 de projeto ativo + 17 entradas da biblioteca + 8 agregadas do 017; a pasta-ponte 006 tem só README)
+- Arquivos dentro das pastas numeradas de projeto: 315 (316 sob PROJETOS/ incluindo a vitrine), incluindo 49 `SKILL.md` (24 de projeto ativo + 17 entradas da biblioteca + 8 agregadas do 017; a pasta-ponte 006 tem só README)
 - Migração pendente: 0
 - Última atualização: 2026-12-23 (contagens conferidas na árvore do repositório nesta data; a skill completa integrada de vagas com currículo ATS e o prompt pronto dela entraram como arquivos extras do projeto 001, sem mudar o número de `SKILL.md` nem as 28 entradas integrais da SKILL-COMPLETA)
 - Versão do repositório: 0.4.0 — não lançada / em desenvolvimento, sem tag nem release nesta fase
