@@ -10,13 +10,14 @@ Dado pessoal e número de operação pessoal não entram aqui: empresa de candid
 
 ## [Não lançado] — 0.4.0 em desenvolvimento (sem tag/release)
 
-A versão 0.4.0 está registrada nos documentos desde 2026-12-05, mas **não foi lançada**: não há tag `v0.4.0` nem release correspondente, e por decisão de 10/12/2026 nenhuma release será criada nesta fase. Os registros históricos abaixo foram mantidos.
+A versão 0.4.0 está registrada nos documentos desde 2026-12-05, mas **não foi lançada**: não há tag `v0.4.0` nem release correspondente, e por decisão de 10/12/2026 nenhuma release será criada nesta fase. Os registros históricos abaixo foram mantidos. As releases existentes são `v0.3.0 — Automação 001 + análise + dashboard` e `v0.3.1 — Workflow de validação incluído`, ambas publicadas em 2026-12-05 (2 releases e 2 tags, conteúdo conferido na fonte em 2027-01-01; são registro histórico da fase inicial, não a versão atual).
 
 ### Superanálise mensal — exemplos fictícios e contagem (2027-01-01)
 
 - Exemplos preenchidos da skill integrada de vagas/currículo ATS e da skill de currículo da biblioteca 008 generalizados para pessoa fictícia declarada, com valores genéricos e listas de bairros como placeholders: biografia real não entra em arquivo público, nem disfarçada de exemplo. A SKILL-COMPLETA recebeu a mesma generalização na entrada correspondente e a correção de aritmética do exemplo de uso (outras 27 entradas).
 - Contagem reconferida na árvore: 315 arquivos dentro das pastas numeradas; 316 sob `PROJETOS/` incluindo a vitrine `PROJETOS/README.md`. Vitrines que diziam "316 dentro das pastas" corrigidas para o denominador certo, sem apagar as entradas históricas.
 - Camada de categorias no README: Automações (projetos de fato) × Ferramentas de produtividade e análise, sem mover pastas (links já divulgados preservados).
+- Camada de categorias completada nas vitrines (ÍNDICE, CATÁLOGO, DASHBOARD e PROJETOS/README, além do README principal): Automações 12 + Ferramentas de produtividade e análise 12 + ponte 006, sem mover pastas. Releases existentes nomeadas com data no DASHBOARD e neste arquivo. Issues antigas de operação pessoal reescritas de forma genérica, sem caminho removido nem dado real de candidatura, e fechadas com motivo genérico.
 
 ### Projeto 001 — Prompt pronto da skill completa integrada (2026-12-23)
 
