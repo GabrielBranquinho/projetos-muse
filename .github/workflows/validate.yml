@@ -1,56 +1,70 @@
-# Validação das Automações 001 e 002
+# Validação da biblioteca e das Automações 001 e 002
 #
-# Em push e pull request que toquem os projetos 001/002 em PROJETOS/
-# (ou este workflow), verifica que os arquivos obrigatórios existem e
-# roda as verificações locais (stdlib Python 3.12, sem dependências).
+# Em todo push e pull request (sem filtro de caminhos: o repositório
+# é documentação e a CI é barata; filtro de caminho já deixou
+# vitrine fora da conferência), verifica os arquivos obrigatórios
+# do 001/002, roda as verificações locais (stdlib Python 3.12, sem
+# dependências) e confere estrutura, vitrines e cópias. Uma vez por
+# semana, mesmo sem push, o job de links externos roda de novo:
+# link externo apodrece sozinho, sem ninguém tocar no repositório.
 #
 # O que é validado:
-# - existência dos arquivos obrigatórios do 001 e do 002 no endereço
-#   novo (PROJETOS/001-triagem-de-vagas e
-#   PROJETOS/002-monitoramento-de-imoveis), na estrutura sanitizada;
+# - existência dos arquivos obrigatórios do 001 e do 002 em
+#   PROJETOS/001-triagem-de-vagas e
+#   PROJETOS/002-monitoramento-de-imoveis, na estrutura sanitizada;
 # - compilação (py_compile) dos scripts do 001 e do 002;
 # - 001: scripts/pontuacao.py --check, scripts/gerar_dashboard.py
 #   --check e scripts/gerar_graficos.py --check sobre os dados de
-#   exemplo fictícios;
-# - 001: testes unittest em scripts/test_pontuacao.py;
-# - 002: scripts/validar_imoveis.py --check sobre os dados de exemplo;
-# - 002: testes unittest em scripts/test_validar_imoveis.py;
-# - estrutura de PROJETOS/ e padrões proibidos
-#   (scripts/validar_projetos.py --check).
+#   exemplo fictícios, e testes unittest;
+# - 002: scripts/validar_imoveis.py --check sobre os dados de
+#   exemplo, e testes unittest;
+# - scripts/validar_projetos.py --check: estrutura de PROJETOS/,
+#   frontmatter, links internos e âncoras em todo .md, padrões
+#   proibidos, contagens das vitrines contra a árvore, cópias da
+#   SKILL-COMPLETA e pontes da biblioteca conferidas por hash;
+# - job links-externos: Lychee confere as URLs externas das
+#   vitrines (README raiz, CATÁLOGO, ÍNDICE, DASHBOARD,
+#   PROJETOS/README e SKILL-COMPLETA/PROMPT).
 #
-# Não há integração com API do Indeed, do Gmail ou de qualquer outro
-# serviço neste workflow: ele valida apenas os arquivos do repositório.
-# A coleta de vagas e a candidatura são agênticas e externas ao repo.
+# Higiene: permissão só de leitura, actions fixadas por SHA de
+# commit (versão no comentário) e Dependabot semanal para
+# github-actions propor a atualização, em vez de tag mutável.
+#
+# Não há integração com API do Indeed, do Gmail ou de qualquer
+# outro serviço de operação neste workflow: ele valida os arquivos
+# do repositório e, no job de links, se as URLs públicas das
+# vitrines respondem. A coleta de vagas e a candidatura são
+# agênticas e externas ao repo.
 
-name: Validar Automações 001 e 002
+name: Validar biblioteca e Automações 001 e 002
 
 on:
   push:
-    paths:
-      - "PROJETOS/001-triagem-de-vagas/**"
-      - "PROJETOS/002-monitoramento-de-imoveis/**"
-      - ".github/workflows/validate.yml"
-      - "PROJETOS/**"
-      - "scripts/validar_projetos.py"
   pull_request:
-    paths:
-      - "PROJETOS/001-triagem-de-vagas/**"
-      - "PROJETOS/002-monitoramento-de-imoveis/**"
-      - ".github/workflows/validate.yml"
-      - "PROJETOS/**"
-      - "scripts/validar_projetos.py"
+  workflow_dispatch:
+  schedule:
+    # Segunda-feira 12:00 UTC: link externo apodrece sem push.
+    - cron: "0 12 * * 1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validar-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Configurar Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
 
@@ -113,5 +127,21 @@ jobs:
       - name: Testes unittest do 002
         run: python3 -m unittest discover -s "PROJETOS/002-monitoramento-de-imoveis/scripts" -p "test_*.py" -v
 
-      - name: Validar estrutura de PROJETOS
+      - name: Validar estrutura, vitrines e cópias
         run: python3 scripts/validar_projetos.py --check
+
+  links-externos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Conferir links externos das vitrines (Lychee)
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          fail: true
+          args: >-
+            --no-progress --max-retries 3 --timeout 20
+            README.md 'CATÁLOGO.md' 'ÍNDICE.md' DASHBOARD.md
+            PROJETOS/README.md SKILL-COMPLETA/PROMPT.md
