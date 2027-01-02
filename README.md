@@ -126,11 +126,3 @@ python3 -m unittest discover -s "PROJETOS/001-triagem-de-vagas/scripts" -p "test
 python3 -m unittest discover -s "PROJETOS/002-monitoramento-de-imoveis/scripts" -p "test_*.py" -v
 python3 scripts/validar_projetos.py --check
 ```
-
-## Instalação assistida — triagem de vagas + currículo ATS (opcional, paga)
-
-**Todo o material deste repositório é gratuito, inclusive o projeto 001 de triagem de vagas. A montagem, para quem não quer montar sozinho, custa R$ 200.**
-
-O primeiro produto com instalação assistida é o de busca de emprego, no repositório [auto-apply-jobs-agent](https://github.com/GabrielBranquinho/auto-apply-jobs-agent): currículo pronto para os sistemas de triagem das empresas (ATS), montado a partir da experiência real da pessoa e aprovado por ela; sistema de triagem rodando todo dia nos portais combinados, lendo cada anúncio por completo e candidatando só nas vagas que passarem em todos os critérios que a pessoa definiu; e, ao fim de cada rodada, a lista numerada "FALTA VOCÊ FAZER" com a ação exata que só a pessoa pode fazer. Instalação presencial em Santa Cruz, Campo Grande e Zona Oeste do Rio de Janeiro, ou por videochamada guiada, sempre na conta e no Muse da própria pessoa — senha quem digita é só ela, nunca é pedida. Preço fechado de **R$ 200**, metade ao agendar e metade quando estiver rodando. Sem promessa de emprego, entrevista ou resposta de recrutador: o que se entrega é a automação instalada, configurada e funcionando, com registro conferível.
-
-Oferta completa, com exemplo preenchido do que a pessoa recebe, para quem é e para quem não é, passo a passo, limites honestos e prova com número e data: **[OFERTA.md](https://github.com/GabrielBranquinho/auto-apply-jobs-agent/blob/main/OFERTA.md)**. Para pedir, preencha o [formulário de pedido](https://docs.google.com/forms/d/e/1FAIpQLScbCjWa_DVqEIBafnHBY-TnWZ09UYUzYdCi786YPjpbmPSCHA/viewform) e deixe seu WhatsApp para retorno — o telefone do autor não fica público. Quem preferir montar sozinho continua com o material completo e gratuito, sem diferença de conteúdo.
