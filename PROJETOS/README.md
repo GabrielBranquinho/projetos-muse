@@ -52,7 +52,7 @@ Na tabela, "Implementada" descreve o método em uso por quem opera e "Publicado 
 
 ## Validação da estrutura
 
-O script `scripts/validar_projetos.py` (somente biblioteca padrão do Python) confere, para cada pasta `PROJETOS/NNN-*/`: os 11 arquivos do padrão, frontmatter com `name` e `description` em todo `SKILL.md` sob `PROJETOS/` (inclusive as skills individuais da biblioteca 008), links internos relativos existentes e ausência de padrões proibidos óbvios (CPF formatado, telefone brasileiro formatado, caminho local absoluto ou de workspace pessoal).
+O script `scripts/validar_projetos.py` (somente biblioteca padrão do Python, sem rede) confere: para cada pasta `PROJETOS/NNN-*/`, os 11 arquivos do padrão; frontmatter com `name` e `description` em todo `SKILL.md` sob `PROJETOS/` (inclusive as skills individuais da biblioteca 008) e na SKILL-COMPLETA; links internos relativos e âncoras existentes em todo arquivo `.md` do repositório; ausência de padrões proibidos óbvios (CPF formatado, telefone brasileiro formatado, caminho local absoluto ou de workspace pessoal); as contagens afirmadas nas vitrines (README raiz, CATÁLOGO, ÍNDICE, DASHBOARD, esta página e o prompt da SKILL-COMPLETA) contra a árvore, com linha histórica de migração declarada fora da conferência; e as cópias do mesmo conteúdo por hash — cada entrada da SKILL-COMPLETA idêntica ao `SKILL.md` de origem após resolver os links relativos, pontes da biblioteca 008 apontando para a fonte única e nome de skill repetido só com uma cópia integral e ponte nas demais. Quem confere URL externa é o Lychee, no job de links da CI; o validador local não busca rede.
 
 ```bash
 python3 scripts/validar_projetos.py --check
@@ -70,10 +70,10 @@ OK: estrutura de PROJETOS válida, sem padrões proibidos.
 
 Contagem atual conferida na árvore em 2027-01-01: 28 projetos ativos + 1 pasta-ponte, 362 arquivos dentro das pastas numeradas de projeto (363 sob `PROJETOS/` incluindo esta vitrine) e 53 `SKILL.md` sob `PROJETOS/`. O número de links internos conferidos só existe como saída do validador executado; sem execução registrada com data, ele não é afirmado aqui.
 
-A CI roda o mesmo validador: o workflow `.github/workflows/validate.yml` inclui `PROJETOS/**` e `scripts/validar_projetos.py` nos `paths` de `push` e `pull_request` e o passo final:
+A CI roda o mesmo validador em todo `push` e `pull_request`, sem filtro de caminhos — filtro já deixou vitrine fora da conferência, e o repositório é documentação com CI barata —, mais um job de links externos com Lychee sobre as vitrines, que também roda uma vez por semana mesmo sem push, porque link externo apodrece sozinho. O workflow `.github/workflows/validate.yml` tem permissão só de leitura, actions fixadas por SHA de commit com Dependabot semanal propondo atualização, e o passo do validador é:
 
 ```yaml
-      - name: Validar estrutura de PROJETOS
+      - name: Validar estrutura, vitrines e cópias
         run: |
           python3 scripts/validar_projetos.py --check
 ```

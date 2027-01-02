@@ -1,0 +1,9 @@
+# Actions fixadas por SHA de commit no workflow; o Dependabot
+# propõe a atualização em pull request, em vez de a tag mutável
+# mudar sozinha. Atualização proposta não é aplicada sem revisão.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

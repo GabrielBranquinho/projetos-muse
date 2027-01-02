@@ -107,7 +107,7 @@ O mecanismo de confiança é o mesmo em todos: regra fixa vira conferência mec�
 - `CERTIFICADOS/` — projeto reproduzível de organização de certificados e cursos ao longo do tempo, sem dados pessoais.
 - `SKILL-COMPLETA/` — as 32 entradas integrais (28 projetos ativos + 4 skills integrais da biblioteca) e o apêndice das 13 pontes num arquivo só, com prompt pronto.
 - `CONECTORES/`, `GUIAS/`, `MODELOS/`, `PADRÕES/` — documentação de apoio: como documentar conectores, guias de uso e implementação, modelos de ficha/prompt/testes e padrões de honestidade e privacidade.
-- `scripts/validar_projetos.py` e `.github/workflows/validate.yml` — validador da estrutura de `PROJETOS/` e sua execução na CI (detalhes e evidência datada em [PROJETOS/README.md](PROJETOS/README.md)).
+- `scripts/validar_projetos.py` e `.github/workflows/validate.yml` — validador de estrutura, contagens das vitrines e cópias por hash, executado na CI em todo push e pull request, com job de links externos das vitrines via Lychee (detalhes e evidência datada em [PROJETOS/README.md](PROJETOS/README.md)).
 
 ## Regras e privacidade
 - Nada de dado pessoal desnecessário, credencial ou documento neste repositório público: exemplo é fictício e declarado, configuração é placeholder, e biografia também é dado pessoal — não entra nem disfarçada de exemplo.
