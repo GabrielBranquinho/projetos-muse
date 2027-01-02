@@ -55,6 +55,7 @@ Sai com código 0 se tudo passar, 1 se houver qualquer falha.
 """
 
 import hashlib
+import os
 import posixpath
 import re
 import sys
@@ -284,7 +285,7 @@ def main():
                 continue
             caminho_bruto, _, fragmento = bruto.partition("#")
             destino = urllib.parse.unquote(caminho_bruto)
-            alvo = (arq.parent / destino) if destino else arq
+            alvo = Path(os.path.normpath(arq.parent / destino)) if destino else arq
             links_conferidos += 1
             if not alvo.exists():
                 falhas.append(
